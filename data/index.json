@@ -4,7 +4,7 @@
   "owner": "deepseek-ai",
   "name": "deepseek-harness",
   "url": "https://github.com/deepseek-ai/deepseek-harness",
-  "stars": 288428,
+  "stars": 288625,
   "lang": "TypeScript",
   "desc": "DeepSeek Harness: Everything is a Plugin.",
   "topics": [
@@ -20,7 +20,7 @@
   "owner": "Coff0xc",
   "name": "AutoRedTeam-Orchestrator",
   "url": "https://github.com/Coff0xc/AutoRedTeam-Orchestrator",
-  "stars": 272,
+  "stars": 273,
   "lang": "Python",
   "desc": "Local MCP/AI attack-surface audit and authorized-engagement evidence gate",
   "topics": [
@@ -41,7 +41,7 @@
   "owner": "Coff0xc",
   "name": "Github-API-scan",
   "url": "https://github.com/Coff0xc/Github-API-scan",
-  "stars": 89,
+  "stars": 90,
   "lang": "Python",
   "desc": "Scan GitHub / local git for leaked AI API keys (OpenAI, Claude, Gemini, xAI, DeepSeek + 50). Pairs each key with its relay URL, checks if it still works, dashboard included.",
   "topics": [
@@ -163,7 +163,7 @@
   "owner": "Coff0xc",
   "name": "coffee-skill",
   "url": "https://github.com/Coff0xc/coffee-skill",
-  "stars": 17,
+  "stars": 18,
   "lang": "Python",
   "desc": "Installable Codex/AgentSkills workflow pack for dev, Agent/RAG, API/data, Office artifacts, research diagrams, and authorized security review.",
   "topics": [
