@@ -15,6 +15,14 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 
+/** 表格单元格转义：先反斜杠后竖线，避免标题里的 \\| 拆列（CodeQL js/incomplete-sanitization） */
+function mdCell(text) {
+  return String(text ?? '')
+    .replace(/\\/g, '\\\\')
+    .replace(/\|/g, '\\|')
+    .replace(/\r?\n/g, ' ')
+}
+
 const OWNER = process.env.SCAN_OWNER || '123caiji'
 const TOKEN = process.env.GH_TOKEN || process.env.GITHUB_TOKEN || ''
 const CHECK_ONLY = process.argv.includes('--check')
@@ -283,13 +291,13 @@ async function main() {
     }
   }
 
-  if (openThreads.length) {
+if (openThreads.length) {
     md.push('## 未关闭的 issue / PR')
     md.push('')
     md.push('| 仓库 | 类型 | 标题 | 作者 | 挂了多久 |')
     md.push('| --- | --- | --- | --- | --- |')
     for (const t of openThreads) {
-      md.push(`| ${t.repo} | [${t.kind} #${t.number}](${t.url}) | ${t.title.replace(/\|/g, '\\|')} | ${t.author} | ${t.ageDays} 天 |`)
+      md.push(`| ${t.repo} | [${t.kind} #${t.number}](${t.url}) | ${mdCell(t.title)} | ${t.author} | ${t.ageDays} 天 |`)
     }
     md.push('')
   }
