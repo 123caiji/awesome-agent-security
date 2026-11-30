@@ -4,7 +4,7 @@
   "owner": "deepseek-ai",
   "name": "deepseek-harness",
   "url": "https://github.com/deepseek-ai/deepseek-harness",
-  "stars": 288625,
+  "stars": 288769,
   "lang": "TypeScript",
   "desc": "DeepSeek Harness: Everything is a Plugin.",
   "topics": [
@@ -41,7 +41,7 @@
   "owner": "Coff0xc",
   "name": "Github-API-scan",
   "url": "https://github.com/Coff0xc/Github-API-scan",
-  "stars": 90,
+  "stars": 91,
   "lang": "Python",
   "desc": "Scan GitHub / local git for leaked AI API keys (OpenAI, Claude, Gemini, xAI, DeepSeek + 50). Pairs each key with its relay URL, checks if it still works, dashboard included.",
   "topics": [
