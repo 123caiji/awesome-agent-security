@@ -5,7 +5,7 @@
 **AI Agent 安全 · DeepSeek Harness 生态 · 代码审计 —— 精选清单**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![entries](https://img.shields.io/badge/entries-36-2f81f7)
+![entries](https://img.shields.io/badge/entries-37-2f81f7)
 ![updated](https://img.shields.io/badge/auto--refreshed-daily-3fb950)
 
 </div>
@@ -45,6 +45,7 @@
 | [Hexstrike-ai-6.2](https://github.com/Coff0xc/Hexstrike-ai-6.2) | 13 | Python | HexStrike 社区分支，强化了 MCP 集成与工具链。 |
 | [AgentRed](https://github.com/Coff0xc/AgentRed) | 9 | TypeScript | TypeScript 写的 AI 红队工作台：任务编排、证据追踪、可交付报告。 |
 | [vero](https://github.com/Coff0xc/vero) | 7 | Go | Go 写的证据驱动自主红队 Agent，面向授权渗透测试。 |
+| [agentharbor](https://github.com/Coff0xc/agentharbor) | 0 | Go | Go 蜜罐：伪装成内部小业务（HTTP/SSH/假 OpenAI API/可选 MCP），拿加密证据 + 种植凭据串联，中心 + 最多 20 节点。明确不是 AI 鉴定器。 |
 <!-- INDEX:END AI 安全与红队工具 -->
 
 ## 2. DeepSeek Harness 插件生态

@@ -239,6 +239,33 @@
   "note": "Go 写的证据驱动自主红队 Agent，面向授权渗透测试。"
  },
  {
+  "section": "AI 安全与红队工具",
+  "owner": "Coff0xc",
+  "name": "agentharbor",
+  "url": "https://github.com/Coff0xc/agentharbor",
+  "stars": 0,
+  "lang": "Go",
+  "desc": "AgentHarbor 2.10.1 (Go, AGPL-3.0). Honeypot posing as a small internal app: HTTP/SSH decoys, optional MCP, fake OpenAI-compatible API, encrypted evidence, planted credentials, hub + up to 20 nodes. Not an AI detector.",
+  "topics": [
+   "canary",
+   "deception",
+   "decoy",
+   "docker",
+   "golang",
+   "honeypot",
+   "http",
+   "incident-response",
+   "llm",
+   "mcp",
+   "openai",
+   "security",
+   "ssh",
+   "threat-hunting",
+   "threat-intelligence"
+  ],
+  "note": "Go 蜜罐：伪装成内部小业务（HTTP/SSH/假 OpenAI API/可选 MCP），拿加密证据 + 种植凭据串联，中心 + 最多 20 节点。明确不是 AI 鉴定器。"
+ },
+ {
   "section": "我的项目",
   "owner": "123caiji",
   "name": "dsh-memory-toolkit",
