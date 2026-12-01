@@ -4,7 +4,7 @@
   "owner": "deepseek-ai",
   "name": "deepseek-harness",
   "url": "https://github.com/deepseek-ai/deepseek-harness",
-  "stars": 289119,
+  "stars": 289513,
   "lang": "TypeScript",
   "desc": "DeepSeek Harness: Everything is a Plugin.",
   "topics": [
@@ -310,7 +310,7 @@
   "url": "https://github.com/Coff0xc/agentharbor",
   "stars": 3,
   "lang": "Go",
-  "desc": "AgentHarbor 2.10.1 (Go, AGPL-3.0). Honeypot posing as a small internal app: HTTP/SSH decoys, optional MCP, fake OpenAI-compatible API, encrypted evidence, planted credentials, hub + up to 20 nodes. Not an AI detector.",
+  "desc": "Go honeypot for HTTP, SSH, MCP and fake OpenAI APIs. Encrypted evidence, planted credentials, hub-and-node. Not an AI detector.",
   "topics": [
    "canary",
    "deception",
