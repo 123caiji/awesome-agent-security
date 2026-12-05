@@ -4,7 +4,7 @@
   "owner": "deepseek-ai",
   "name": "deepseek-harness",
   "url": "https://github.com/deepseek-ai/deepseek-harness",
-  "stars": 290696,
+  "stars": 291063,
   "lang": "TypeScript",
   "desc": "DeepSeek Harness: Everything is a Plugin.",
   "topics": [
@@ -20,7 +20,7 @@
   "owner": "Coff0xc",
   "name": "AutoRedTeam-Orchestrator",
   "url": "https://github.com/Coff0xc/AutoRedTeam-Orchestrator",
-  "stars": 273,
+  "stars": 274,
   "lang": "Python",
   "desc": "Local MCP/AI attack-surface audit and authorized-engagement evidence gate",
   "topics": [
@@ -105,7 +105,7 @@
   "owner": "Coff0xc",
   "name": "CTF-MCP",
   "url": "https://github.com/Coff0xc/CTF-MCP",
-  "stars": 32,
+  "stars": 33,
   "lang": "Python",
   "desc": "MCP Server for CTF challenges - 126 tools for Web/Crypto/Pwn",
   "topics": [
@@ -141,7 +141,7 @@
   "owner": "Coff0xc",
   "name": "LLM-Security-Assessment-Framework",
   "url": "https://github.com/Coff0xc/LLM-Security-Assessment-Framework",
-  "stars": 25,
+  "stars": 26,
   "lang": "Python",
   "desc": "FORGEDAN — An Evolutionary Framework for LLM Security Assessment | 6 Attack Methods | 18 Model Adapters | Vue 3 Dashboard | Web Security Scanning",
   "topics": [
@@ -308,7 +308,7 @@
   "owner": "Coff0xc",
   "name": "agentharbor",
   "url": "https://github.com/Coff0xc/agentharbor",
-  "stars": 3,
+  "stars": 4,
   "lang": "Go",
   "desc": "Go honeypot for HTTP, SSH, MCP and fake OpenAI APIs. Encrypted evidence, planted credentials, hub-and-node. Not an AI detector.",
   "topics": [
