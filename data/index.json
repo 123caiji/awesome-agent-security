@@ -4,7 +4,7 @@
   "owner": "deepseek-ai",
   "name": "deepseek-harness",
   "url": "https://github.com/deepseek-ai/deepseek-harness",
-  "stars": 291125,
+  "stars": 291315,
   "lang": "TypeScript",
   "desc": "DeepSeek Harness: Everything is a Plugin.",
   "topics": [
@@ -163,7 +163,7 @@
   "owner": "Coff0xc",
   "name": "coffee-skill",
   "url": "https://github.com/Coff0xc/coffee-skill",
-  "stars": 18,
+  "stars": 19,
   "lang": "Python",
   "desc": "Installable Codex/AgentSkills workflow pack for dev, Agent/RAG, API/data, Office artifacts, research diagrams, and authorized security review.",
   "topics": [
