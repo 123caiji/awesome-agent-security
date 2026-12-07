@@ -4,7 +4,7 @@
   "owner": "deepseek-ai",
   "name": "deepseek-harness",
   "url": "https://github.com/deepseek-ai/deepseek-harness",
-  "stars": 291635,
+  "stars": 291824,
   "lang": "TypeScript",
   "desc": "DeepSeek Harness: Everything is a Plugin.",
   "topics": [
@@ -75,7 +75,7 @@
   "url": "https://github.com/Coff0xc/catchclaw",
   "stars": 34,
   "lang": "Go",
-  "desc": "CatchClaw v6.0.0 (Go), MIT license. Authorized AI/LLM platform assessment: 25 stacks, 412 modules, DAG orchestration, Nuclei, OSINT, MCP. Written authorization required for every target.",
+  "desc": "Authorized AI/LLM platform assessment in Go (MIT). Version, module count, and platform profiles are in the README. Written authorization required for every target.",
   "topics": [
    "ai-security",
    "dify",
@@ -165,7 +165,7 @@
   "url": "https://github.com/Coff0xc/coffee-skill",
   "stars": 20,
   "lang": "Python",
-  "desc": "Installable Codex/AgentSkills workflow pack for dev, Agent/RAG, API/data, Office artifacts, research diagrams, and authorized security review.",
+  "desc": "Installable Codex/AgentSkills workflow pack for dev, Agent/RAG, API/data, Office artifacts, research diagrams, and authorized security review. Source-available; commercial use needs written permission.",
   "topics": [
    "agent-skills",
    "ai-agents",
