@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T13:40:25.722Z",
+  "generatedAt": "2026-12-09T02:36:05.410Z",
   "owner": "123caiji",
   "profile": {
     "followers": 5,
@@ -18,7 +18,7 @@
     "suggestions": 4
   },
   "trend": {
-    "since": "2026-12-08T04:25:49.166Z",
+    "since": "2026-12-08T13:40:25.722Z",
     "changes": [
       {
         "key": "repos",
@@ -44,16 +44,16 @@
       {
         "key": "active7d",
         "label": "近 7 天活跃仓库",
-        "before": 5,
+        "before": 4,
         "after": 4,
-        "delta": -1
+        "delta": 0
       },
       {
         "key": "commits7d",
         "label": "近 7 天提交",
-        "before": 100,
+        "before": 94,
         "after": 94,
-        "delta": -6
+        "delta": 0
       },
       {
         "key": "blocking",
@@ -97,20 +97,39 @@
   "openThreads": [],
   "own": [
     {
+      "name": "123caiji",
+      "url": "https://github.com/123caiji/123caiji",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "sizeKB": 258,
+      "pushedAt": "2026-12-09T02:00:13Z",
+      "staleDays": 0,
+      "license": "MIT",
+      "description": "GitHub profile README with live stats and an auto-generated contribution snake.",
+      "isMirror": false,
+      "hasWiki": false,
+      "commits7d": 12,
+      "archived": false,
+      "isProfile": true,
+      "defaultBranch": "main"
+    },
+    {
       "name": "ai-world",
       "url": "https://github.com/123caiji/ai-world",
       "language": "JavaScript",
       "stars": 3,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 39072,
-      "pushedAt": "2026-12-08T13:12:14Z",
+      "sizeKB": 39556,
+      "pushedAt": "2026-12-09T00:14:51Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
       "isMirror": false,
       "hasWiki": false,
-      "commits7d": 61,
+      "commits7d": 60,
       "archived": false,
       "isProfile": false,
       "defaultBranch": "main"
@@ -122,8 +141,8 @@
       "stars": 1,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 405,
-      "pushedAt": "2026-12-08T04:26:23Z",
+      "sizeKB": 411,
+      "pushedAt": "2026-12-08T14:21:15Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
@@ -132,25 +151,6 @@
       "commits7d": 21,
       "archived": false,
       "isProfile": false,
-      "defaultBranch": "main"
-    },
-    {
-      "name": "123caiji",
-      "url": "https://github.com/123caiji/123caiji",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "issues": 0,
-      "sizeKB": 254,
-      "pushedAt": "2026-12-08T03:42:35Z",
-      "staleDays": 0,
-      "license": "MIT",
-      "description": "GitHub profile README with live stats and an auto-generated contribution snake.",
-      "isMirror": false,
-      "hasWiki": false,
-      "commits7d": 11,
-      "archived": false,
-      "isProfile": true,
       "defaultBranch": "main"
     },
     {
@@ -181,7 +181,7 @@
       "issues": 0,
       "sizeKB": 60,
       "pushedAt": "2026-12-07T02:08:39Z",
-      "staleDays": 1,
+      "staleDays": 2,
       "license": "MIT",
       "description": "白名单内的狩猎自动化：只打公开授权靶场（scanme/vulnweb），限速 + 非侵入模板，不扫自有资产。",
       "isMirror": false,
