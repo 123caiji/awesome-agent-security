@@ -55,7 +55,7 @@
 <!-- INDEX:START DeepSeek Harness 插件生态 -->
 | 项目 | ★ | 语言 | 简介 |
 | --- | --- | --- | --- |
-| [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 292859 | TypeScript | DSH Agent 框架本体：一切皆插件（Cordis 插件体系 + profile 组合 + Web 客户端），下面这些插件都挂在它上面。 |
+| [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 293051 | TypeScript | DSH Agent 框架本体：一切皆插件（Cordis 插件体系 + profile 组合 + Web 客户端），下面这些插件都挂在它上面。 |
 | [dsh-recommend](https://github.com/zp-home/dsh-recommend) | 26 | JavaScript | DSH 生态里最热的插件发现面板，用来筛选值得装的插件。 |
 | [dsh-weixin-clawbot](https://github.com/zp-home/dsh-weixin-clawbot) | 4 | JavaScript | 把微信接入 DeepSeek Harness 的桥接插件。 |
 | [dsh-dev-sandbox](https://github.com/zp-home/dsh-dev-sandbox) | 2 | TypeScript | 给 DSH 会话加隔离沙箱的开发插件。 |
@@ -93,7 +93,7 @@
 | --- | --- | --- | --- |
 | [AI-LLM-Agent-Learning](https://github.com/123caiji/AI-LLM-Agent-Learning) | 9 | Python | LLM / Agent 学习路线与笔记（RAG、MCP、LangGraph、提示工程）。 |
 | [dsh-memory-toolkit](https://github.com/123caiji/dsh-memory-toolkit) | 5 | TypeScript | 给 Agent 加长期记忆与知识图谱的 DSH 插件（图记忆 + 向量检索 + token 优化）。 |
-| [ai-world](https://github.com/123caiji/ai-world) | 3 | JavaScript | 纯 GitHub Actions 的 AI 情报雷达：20 个公开源 + GitHub 四榜 + 插件 diff，产出静态站与 RSS，零依赖零成本。 |
+| [ai-world](https://github.com/123caiji/ai-world) | 4 | JavaScript | 纯 GitHub Actions 的 AI 情报雷达：20 个公开源 + GitHub 四榜 + 插件 diff，产出静态站与 RSS，零依赖零成本。 |
 | [security-research-toolkit](https://github.com/123caiji/security-research-toolkit) | 2 | Python | Web 安全研究工具箱：侦察、SQLi/SSRF/XSS 验证脚本与 CTF 记录。 |
 | [stm32-iot-smart-home](https://github.com/123caiji/stm32-iot-smart-home) | 2 | C | STM32 + LoRa + FreeRTOS 的环境监测智能家居毕业设计。 |
 | [wulao](https://github.com/123caiji/wulao) | 1 | — | AI / 大模型学习笔记。 |

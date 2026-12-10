@@ -4,7 +4,7 @@
   "owner": "deepseek-ai",
   "name": "deepseek-harness",
   "url": "https://github.com/deepseek-ai/deepseek-harness",
-  "stars": 292859,
+  "stars": 293051,
   "lang": "TypeScript",
   "desc": "DeepSeek Harness: Everything is a Plugin.",
   "topics": [
@@ -320,22 +320,11 @@
   "note": "Go 蜜罐：伪装成内部小业务（HTTP/SSH/假 OpenAI API/可选 MCP），拿加密证据 + 种植凭据串联，中心 + 最多 20 节点。明确不是 AI 鉴定器。"
  },
  {
-  "section": "代码审计与安全学习",
-  "owner": "well-lzz",
-  "name": "chronos",
-  "url": "https://github.com/well-lzz/chronos",
-  "stars": 3,
-  "lang": "Go",
-  "desc": "",
-  "topics": [],
-  "note": "Go 写的安全实验/调度项目。"
- },
- {
   "section": "我的项目",
   "owner": "123caiji",
   "name": "ai-world",
   "url": "https://github.com/123caiji/ai-world",
-  "stars": 3,
+  "stars": 4,
   "lang": "JavaScript",
   "desc": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
   "topics": [
@@ -351,6 +340,17 @@
    "rss"
   ],
   "note": "纯 GitHub Actions 的 AI 情报雷达：20 个公开源 + GitHub 四榜 + 插件 diff，产出静态站与 RSS，零依赖零成本。"
+ },
+ {
+  "section": "代码审计与安全学习",
+  "owner": "well-lzz",
+  "name": "chronos",
+  "url": "https://github.com/well-lzz/chronos",
+  "stars": 3,
+  "lang": "Go",
+  "desc": "",
+  "topics": [],
+  "note": "Go 写的安全实验/调度项目。"
  },
  {
   "section": "DeepSeek Harness 插件生态",
