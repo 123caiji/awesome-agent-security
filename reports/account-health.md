@@ -1,6 +1,6 @@
 # 账号健康报告 · 123caiji
 
-> 自动生成于 2026-12-09T15:29:31.235Z（UTC）· 由 .github/workflows/account-scan.yml 每日扫描，请勿手改
+> 自动生成于 2026-12-10T06:51:36.772Z（UTC）· 由 .github/workflows/account-scan.yml 每日扫描，请勿手改
 
 ## 概览
 
@@ -10,7 +10,7 @@
 | 自有仓库 star 合计 | 25 |
 | 自有仓库未关闭 issue/PR | 1 |
 | 近 7 天有推送的仓库 | 4 / 17 |
-| 近 7 天提交数 | 95 |
+| 近 7 天提交数 | 96 |
 | 待处理（阻塞） | 0 |
 | 待处理（建议） | 4 |
 
@@ -22,7 +22,7 @@
 | 自有仓库 star | 25 | 25 | 持平 |
 | 未关闭 issue/PR | 1 | 1 | 持平 |
 | 近 7 天活跃仓库 | 4 | 4 | 持平 |
-| 近 7 天提交 | 94 | 95 | +1 |
+| 近 7 天提交 | 95 | 96 | +1 |
 | 阻塞项 | 0 | 0 | 持平 |
 | 建议项 | 4 | 4 | 持平 |
 
@@ -41,9 +41,9 @@
 
 | 仓库 | 语言 | ★ | Fork | Issue/PR | 记录体积 | HEAD 体积 | 近 7 天提交 | 最后推送 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ai-world](https://github.com/123caiji/ai-world) | JavaScript | 3 | 0 | 0 | 39 MB | — | 61 | 2026-12-09 | MIT |
-| [123caiji](https://github.com/123caiji/123caiji) | JavaScript | 0 | 0 | 0 | 261 KB | — | 11 | 2026-12-09 | MIT |
-| [awesome-agent-security](https://github.com/123caiji/awesome-agent-security) | JavaScript | 1 | 0 | 0 | 417 KB | — | 22 | 2026-12-09 | MIT |
+| [ai-world](https://github.com/123caiji/ai-world) | JavaScript | 3 | 0 | 0 | 40 MB | — | 61 | 2026-12-10 | MIT |
+| [123caiji](https://github.com/123caiji/123caiji) | JavaScript | 0 | 0 | 0 | 265 KB | — | 12 | 2026-12-10 | MIT |
+| [awesome-agent-security](https://github.com/123caiji/awesome-agent-security) | JavaScript | 1 | 0 | 0 | 317 KB | — | 22 | 2026-12-09 | MIT |
 | [kangyang-digital-twin](https://github.com/123caiji/kangyang-digital-twin) | Vue | 1 | 0 | 1 | 2 MB | — | 0 | 2026-12-07 | MIT |
 | [hunt-lab](https://github.com/123caiji/hunt-lab) | JavaScript | 0 | 0 | 0 | 60 KB | — | 1 | 2026-12-07 | MIT |
 | [dsh-memory-toolkit](https://github.com/123caiji/dsh-memory-toolkit) | TypeScript | 5 | 0 | 0 | 2 MB | — | 0 | 2026-11-30 | MIT |
@@ -90,27 +90,27 @@
 | [AegisHook](https://github.com/123caiji/AegisHook) | 2026-10-12 | 有更新 |
 | [ScopeSentry](https://github.com/123caiji/ScopeSentry) | 2026-10-11 | 有更新 |
 | [kb-graph](https://github.com/123caiji/kb-graph) | 2026-09-10 | 有更新 |
-| [AgentRed](https://github.com/123caiji/AgentRed) | 2026-09-08 | 92 天未动 |
+| [AgentRed](https://github.com/123caiji/AgentRed) | 2026-09-08 | 93 天未动 |
 | [Cairn](https://github.com/123caiji/Cairn) | 2026-09-07 | 93 天未动 |
-| [toolkit](https://github.com/123caiji/toolkit) | 2026-09-02 | 97 天未动 |
-| [architecture-open-source-research](https://github.com/123caiji/architecture-open-source-research) | 2026-08-12 | 118 天未动 |
+| [toolkit](https://github.com/123caiji/toolkit) | 2026-09-02 | 98 天未动 |
+| [architecture-open-source-research](https://github.com/123caiji/architecture-open-source-research) | 2026-08-12 | 119 天未动 |
 | [binwalk](https://github.com/123caiji/binwalk) | 2026-08-11 | 120 天未动 |
 | [vero](https://github.com/123caiji/vero) | 2026-08-07 | 124 天未动 |
 | [hexstrike-ai](https://github.com/123caiji/hexstrike-ai) | 2026-08-03 | 128 天未动 |
 | [term3-lab](https://github.com/123caiji/term3-lab) | 2026-07-14 | 148 天未动 |
 | [Bad-Guy](https://github.com/123caiji/Bad-Guy) | 2026-07-02 | 160 天未动 |
-| [astah-diagram-automation](https://github.com/123caiji/astah-diagram-automation) | 2026-07-01 | 161 天未动 |
+| [astah-diagram-automation](https://github.com/123caiji/astah-diagram-automation) | 2026-07-01 | 162 天未动 |
 | [Code-Audit](https://github.com/123caiji/Code-Audit) | 2026-06-30 | 162 天未动 |
-| [database_scan](https://github.com/123caiji/database_scan) | 2026-06-17 | 175 天未动 |
-| [audit-skills](https://github.com/123caiji/audit-skills) | 2026-06-16 | 176 天未动 |
+| [database_scan](https://github.com/123caiji/database_scan) | 2026-06-17 | 176 天未动 |
+| [audit-skills](https://github.com/123caiji/audit-skills) | 2026-06-16 | 177 天未动 |
 | [CACM](https://github.com/123caiji/CACM) | 2026-06-10 | 182 天未动 |
 | [net-audit-skills](https://github.com/123caiji/net-audit-skills) | 2026-06-01 | 191 天未动 |
 | [Hexstrike-ai-6.2](https://github.com/123caiji/Hexstrike-ai-6.2) | 2026-04-21 | 232 天未动 |
 | [java-decompile-mcp](https://github.com/123caiji/java-decompile-mcp) | 2026-01-23 | 320 天未动 |
-| [memory-shell-mcp](https://github.com/123caiji/memory-shell-mcp) | 2026-01-14 | 329 天未动 |
+| [memory-shell-mcp](https://github.com/123caiji/memory-shell-mcp) | 2026-01-14 | 330 天未动 |
 | [Code-Audit-Scanner](https://github.com/123caiji/Code-Audit-Scanner) | 2025-12-25 | 349 天未动 |
 | [DarKnuclei](https://github.com/123caiji/DarKnuclei) | 2025-06-06 | 551 天未动 |
-| [teorias-numeradas](https://github.com/123caiji/teorias-numeradas) | 2025-06-02 | 555 天未动 |
+| [teorias-numeradas](https://github.com/123caiji/teorias-numeradas) | 2025-06-02 | 556 天未动 |
 | [xxl-job-FLM](https://github.com/123caiji/xxl-job-FLM) | 2025-01-26 | 682 天未动 |
 | [mqtt-pwn](https://github.com/123caiji/mqtt-pwn) | 2024-08-09 | 852 天未动 |
 | [manuals](https://github.com/123caiji/manuals) | 2022-04-28 | 1686 天未动 |
