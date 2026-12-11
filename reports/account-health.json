@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T17:17:12.347Z",
+  "generatedAt": "2026-12-11T00:07:39.850Z",
   "owner": "123caiji",
   "profile": {
     "followers": 6,
@@ -12,13 +12,13 @@
     "stars": 26,
     "openIssues": 1,
     "active7d": 4,
-    "commits7d": 97,
+    "commits7d": 101,
     "wikiOn": 0,
     "blocking": 0,
     "suggestions": 4
   },
   "trend": {
-    "since": "2026-12-10T06:51:36.772Z",
+    "since": "2026-12-10T17:17:12.347Z",
     "changes": [
       {
         "key": "repos",
@@ -30,9 +30,9 @@
       {
         "key": "stars",
         "label": "自有仓库 star",
-        "before": 25,
+        "before": 26,
         "after": 26,
-        "delta": 1
+        "delta": 0
       },
       {
         "key": "openIssues",
@@ -51,9 +51,9 @@
       {
         "key": "commits7d",
         "label": "近 7 天提交",
-        "before": 96,
-        "after": 97,
-        "delta": 1
+        "before": 97,
+        "after": 101,
+        "delta": 4
       },
       {
         "key": "blocking",
@@ -103,33 +103,14 @@
       "stars": 4,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 40976,
-      "pushedAt": "2026-12-10T14:58:08Z",
+      "sizeKB": 41087,
+      "pushedAt": "2026-12-10T23:14:52Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
       "isMirror": false,
       "hasWiki": false,
-      "commits7d": 60,
-      "archived": false,
-      "isProfile": false,
-      "defaultBranch": "main"
-    },
-    {
-      "name": "awesome-agent-security",
-      "url": "https://github.com/123caiji/awesome-agent-security",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "issues": 0,
-      "sizeKB": 323,
-      "pushedAt": "2026-12-10T06:52:27Z",
-      "staleDays": 0,
-      "license": "MIT",
-      "description": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
-      "isMirror": false,
-      "hasWiki": false,
-      "commits7d": 24,
+      "commits7d": 61,
       "archived": false,
       "isProfile": false,
       "defaultBranch": "main"
@@ -141,16 +122,35 @@
       "stars": 0,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 269,
-      "pushedAt": "2026-12-10T05:52:42Z",
+      "sizeKB": 272,
+      "pushedAt": "2026-12-10T19:34:07Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "GitHub profile README with live stats and an auto-generated contribution snake.",
       "isMirror": false,
       "hasWiki": false,
-      "commits7d": 12,
+      "commits7d": 13,
       "archived": false,
       "isProfile": true,
+      "defaultBranch": "main"
+    },
+    {
+      "name": "awesome-agent-security",
+      "url": "https://github.com/123caiji/awesome-agent-security",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "issues": 0,
+      "sizeKB": 330,
+      "pushedAt": "2026-12-10T18:04:38Z",
+      "staleDays": 0,
+      "license": "MIT",
+      "description": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
+      "isMirror": false,
+      "hasWiki": false,
+      "commits7d": 26,
+      "archived": false,
+      "isProfile": false,
       "defaultBranch": "main"
     },
     {
