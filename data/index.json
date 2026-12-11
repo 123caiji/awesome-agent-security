@@ -4,7 +4,7 @@
   "owner": "deepseek-ai",
   "name": "deepseek-harness",
   "url": "https://github.com/deepseek-ai/deepseek-harness",
-  "stars": 293128,
+  "stars": 293532,
   "lang": "TypeScript",
   "desc": "DeepSeek Harness: Everything is a Plugin.",
   "topics": [
@@ -20,7 +20,7 @@
   "owner": "Coff0xc",
   "name": "AutoRedTeam-Orchestrator",
   "url": "https://github.com/Coff0xc/AutoRedTeam-Orchestrator",
-  "stars": 275,
+  "stars": 276,
   "lang": "Python",
   "desc": "Local MCP/AI attack-surface audit and authorized-engagement evidence gate",
   "topics": [
@@ -105,7 +105,7 @@
   "owner": "Coff0xc",
   "name": "CTF-MCP",
   "url": "https://github.com/Coff0xc/CTF-MCP",
-  "stars": 33,
+  "stars": 32,
   "lang": "Python",
   "desc": "MCP Server for CTF challenges - 126 tools for Web/Crypto/Pwn",
   "topics": [
