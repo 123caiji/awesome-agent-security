@@ -1,6 +1,6 @@
 # 账号健康报告 · 123caiji
 
-> 自动生成于 2026-12-12T17:19:40.131Z（UTC）· 由 .github/workflows/account-scan.yml 每日扫描，请勿手改
+> 自动生成于 2026-12-13T00:04:52.197Z（UTC）· 由 .github/workflows/account-scan.yml 每日扫描，请勿手改
 
 ## 概览
 
@@ -10,7 +10,7 @@
 | 自有仓库 star 合计 | 26 |
 | 自有仓库未关闭 issue/PR | 1 |
 | 近 7 天有推送的仓库 | 4 / 17 |
-| 近 7 天提交数 | 101 |
+| 近 7 天提交数 | 104 |
 | 待处理（阻塞） | 0 |
 | 待处理（建议） | 4 |
 
@@ -22,7 +22,7 @@
 | 自有仓库 star | 26 | 26 | 持平 |
 | 未关闭 issue/PR | 1 | 1 | 持平 |
 | 近 7 天活跃仓库 | 4 | 4 | 持平 |
-| 近 7 天提交 | 102 | 101 | -1 |
+| 近 7 天提交 | 101 | 104 | +3 |
 | 阻塞项 | 0 | 0 | 持平 |
 | 建议项 | 4 | 4 | 持平 |
 
@@ -41,9 +41,9 @@
 
 | 仓库 | 语言 | ★ | Fork | Issue/PR | 记录体积 | HEAD 体积 | 近 7 天提交 | 最后推送 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ai-world](https://github.com/123caiji/ai-world) | JavaScript | 4 | 0 | 0 | 41 MB | — | 61 | 2026-12-12 | MIT |
-| [awesome-agent-security](https://github.com/123caiji/awesome-agent-security) | JavaScript | 1 | 0 | 0 | 348 KB | — | 26 | 2026-12-12 | MIT |
-| [123caiji](https://github.com/123caiji/123caiji) | JavaScript | 0 | 0 | 0 | 283 KB | — | 13 | 2026-12-12 | MIT |
+| [ai-world](https://github.com/123caiji/ai-world) | JavaScript | 4 | 0 | 0 | 42 MB | — | 61 | 2026-12-12 | MIT |
+| [123caiji](https://github.com/123caiji/123caiji) | JavaScript | 0 | 0 | 0 | 287 KB | — | 14 | 2026-12-12 | MIT |
+| [awesome-agent-security](https://github.com/123caiji/awesome-agent-security) | JavaScript | 1 | 0 | 0 | 355 KB | — | 28 | 2026-12-12 | MIT |
 | [kangyang-digital-twin](https://github.com/123caiji/kangyang-digital-twin) | Vue | 1 | 0 | 1 | 2 MB | — | 0 | 2026-12-07 | MIT |
 | [hunt-lab](https://github.com/123caiji/hunt-lab) | JavaScript | 0 | 0 | 0 | 60 KB | — | 1 | 2026-12-07 | MIT |
 | [dsh-memory-toolkit](https://github.com/123caiji/dsh-memory-toolkit) | TypeScript | 5 | 0 | 0 | 2 MB | — | 0 | 2026-11-30 | MIT |
@@ -92,8 +92,8 @@
 | [kb-graph](https://github.com/123caiji/kb-graph) | 2026-09-10 | 93 天未动 |
 | [AgentRed](https://github.com/123caiji/AgentRed) | 2026-09-08 | 95 天未动 |
 | [Cairn](https://github.com/123caiji/Cairn) | 2026-09-07 | 96 天未动 |
-| [toolkit](https://github.com/123caiji/toolkit) | 2026-09-02 | 100 天未动 |
-| [architecture-open-source-research](https://github.com/123caiji/architecture-open-source-research) | 2026-08-12 | 121 天未动 |
+| [toolkit](https://github.com/123caiji/toolkit) | 2026-09-02 | 101 天未动 |
+| [architecture-open-source-research](https://github.com/123caiji/architecture-open-source-research) | 2026-08-12 | 122 天未动 |
 | [binwalk](https://github.com/123caiji/binwalk) | 2026-08-11 | 123 天未动 |
 | [vero](https://github.com/123caiji/vero) | 2026-08-07 | 127 天未动 |
 | [hexstrike-ai](https://github.com/123caiji/hexstrike-ai) | 2026-08-03 | 131 天未动 |
