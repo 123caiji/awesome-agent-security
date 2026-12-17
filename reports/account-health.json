@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:44:08.515Z",
+  "generatedAt": "2026-12-17T00:55:57.354Z",
   "owner": "123caiji",
   "profile": {
     "followers": 6,
@@ -12,20 +12,20 @@
     "stars": 26,
     "openIssues": 0,
     "active7d": 6,
-    "commits7d": 110,
+    "commits7d": 111,
     "wikiOn": 1,
     "blocking": 0,
     "suggestions": 5
   },
   "trend": {
-    "since": "2026-12-16T05:11:01.052Z",
+    "since": "2026-12-16T13:44:08.515Z",
     "changes": [
       {
         "key": "repos",
         "label": "公开仓库",
-        "before": 68,
+        "before": 69,
         "after": 69,
-        "delta": 1
+        "delta": 0
       },
       {
         "key": "stars",
@@ -44,16 +44,16 @@
       {
         "key": "active7d",
         "label": "近 7 天活跃仓库",
-        "before": 5,
+        "before": 6,
         "after": 6,
-        "delta": 1
+        "delta": 0
       },
       {
         "key": "commits7d",
         "label": "近 7 天提交",
-        "before": 101,
-        "after": 110,
-        "delta": 9
+        "before": 110,
+        "after": 111,
+        "delta": 1
       },
       {
         "key": "blocking",
@@ -65,9 +65,9 @@
       {
         "key": "suggestions",
         "label": "建议项",
-        "before": 4,
+        "before": 5,
         "after": 5,
-        "delta": 1
+        "delta": 0
       }
     ]
   },
@@ -102,6 +102,63 @@
   "openThreads": [],
   "own": [
     {
+      "name": "123caiji",
+      "url": "https://github.com/123caiji/123caiji",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "sizeKB": 250,
+      "pushedAt": "2026-12-17T00:29:22Z",
+      "staleDays": 0,
+      "license": "MIT",
+      "description": "GitHub profile README with live stats and an auto-generated contribution snake.",
+      "isMirror": false,
+      "hasWiki": false,
+      "commits7d": 14,
+      "archived": false,
+      "isProfile": true,
+      "defaultBranch": "main"
+    },
+    {
+      "name": "ai-world",
+      "url": "https://github.com/123caiji/ai-world",
+      "language": "JavaScript",
+      "stars": 4,
+      "forks": 0,
+      "issues": 0,
+      "sizeKB": 46237,
+      "pushedAt": "2026-12-16T22:57:46Z",
+      "staleDays": 0,
+      "license": "MIT",
+      "description": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
+      "isMirror": false,
+      "hasWiki": false,
+      "commits7d": 61,
+      "archived": false,
+      "isProfile": false,
+      "defaultBranch": "main"
+    },
+    {
+      "name": "awesome-agent-security",
+      "url": "https://github.com/123caiji/awesome-agent-security",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "issues": 0,
+      "sizeKB": 405,
+      "pushedAt": "2026-12-16T14:19:18Z",
+      "staleDays": 0,
+      "license": "MIT",
+      "description": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
+      "isMirror": false,
+      "hasWiki": false,
+      "commits7d": 27,
+      "archived": false,
+      "isProfile": false,
+      "defaultBranch": "main"
+    },
+    {
       "name": "typorea",
       "url": "https://github.com/123caiji/typorea",
       "language": "TypeScript",
@@ -116,63 +173,6 @@
       "isMirror": false,
       "hasWiki": true,
       "commits7d": 7,
-      "archived": false,
-      "isProfile": false,
-      "defaultBranch": "main"
-    },
-    {
-      "name": "ai-world",
-      "url": "https://github.com/123caiji/ai-world",
-      "language": "JavaScript",
-      "stars": 4,
-      "forks": 0,
-      "issues": 0,
-      "sizeKB": 45291,
-      "pushedAt": "2026-12-16T11:55:13Z",
-      "staleDays": 0,
-      "license": "MIT",
-      "description": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
-      "isMirror": false,
-      "hasWiki": false,
-      "commits7d": 61,
-      "archived": false,
-      "isProfile": false,
-      "defaultBranch": "main"
-    },
-    {
-      "name": "123caiji",
-      "url": "https://github.com/123caiji/123caiji",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "issues": 0,
-      "sizeKB": 311,
-      "pushedAt": "2026-12-16T05:29:21Z",
-      "staleDays": 0,
-      "license": "MIT",
-      "description": "GitHub profile README with live stats and an auto-generated contribution snake.",
-      "isMirror": false,
-      "hasWiki": false,
-      "commits7d": 13,
-      "archived": false,
-      "isProfile": true,
-      "defaultBranch": "main"
-    },
-    {
-      "name": "awesome-agent-security",
-      "url": "https://github.com/123caiji/awesome-agent-security",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "issues": 0,
-      "sizeKB": 398,
-      "pushedAt": "2026-12-16T05:11:32Z",
-      "staleDays": 0,
-      "license": "MIT",
-      "description": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
-      "isMirror": false,
-      "hasWiki": false,
-      "commits7d": 27,
       "archived": false,
       "isProfile": false,
       "defaultBranch": "main"
