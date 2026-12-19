@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T01:16:08.517Z",
+  "generatedAt": "2026-12-19T08:33:53.766Z",
   "owner": "123caiji",
   "profile": {
     "followers": 6,
@@ -12,13 +12,13 @@
     "stars": 27,
     "openIssues": 0,
     "active7d": 6,
-    "commits7d": 110,
+    "commits7d": 109,
     "wikiOn": 1,
     "blocking": 0,
     "suggestions": 5
   },
   "trend": {
-    "since": "2026-12-18T08:45:37.484Z",
+    "since": "2026-12-19T01:16:08.517Z",
     "changes": [
       {
         "key": "repos",
@@ -30,9 +30,9 @@
       {
         "key": "stars",
         "label": "自有仓库 star",
-        "before": 26,
+        "before": 27,
         "after": 27,
-        "delta": 1
+        "delta": 0
       },
       {
         "key": "openIssues",
@@ -51,8 +51,8 @@
       {
         "key": "commits7d",
         "label": "近 7 天提交",
-        "before": 111,
-        "after": 110,
+        "before": 110,
+        "after": 109,
         "delta": -1
       },
       {
@@ -108,14 +108,33 @@
       "stars": 5,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 47759,
-      "pushedAt": "2026-12-19T00:40:25Z",
+      "sizeKB": 47529,
+      "pushedAt": "2026-12-19T07:42:58Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
       "isMirror": false,
       "hasWiki": false,
-      "commits7d": 61,
+      "commits7d": 60,
+      "archived": false,
+      "isProfile": false,
+      "defaultBranch": "main"
+    },
+    {
+      "name": "awesome-agent-security",
+      "url": "https://github.com/123caiji/awesome-agent-security",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "issues": 0,
+      "sizeKB": 436,
+      "pushedAt": "2026-12-19T06:17:51Z",
+      "staleDays": 0,
+      "license": "MIT",
+      "description": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
+      "isMirror": false,
+      "hasWiki": false,
+      "commits7d": 27,
       "archived": false,
       "isProfile": false,
       "defaultBranch": "main"
@@ -127,8 +146,8 @@
       "stars": 0,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 263,
-      "pushedAt": "2026-12-18T17:15:34Z",
+      "sizeKB": 267,
+      "pushedAt": "2026-12-19T03:31:47Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "GitHub profile README with live stats and an auto-generated contribution snake.",
@@ -137,25 +156,6 @@
       "commits7d": 13,
       "archived": false,
       "isProfile": true,
-      "defaultBranch": "main"
-    },
-    {
-      "name": "awesome-agent-security",
-      "url": "https://github.com/123caiji/awesome-agent-security",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "issues": 0,
-      "sizeKB": 430,
-      "pushedAt": "2026-12-18T09:31:44Z",
-      "staleDays": 0,
-      "license": "MIT",
-      "description": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
-      "isMirror": false,
-      "hasWiki": false,
-      "commits7d": 27,
-      "archived": false,
-      "isProfile": false,
       "defaultBranch": "main"
     },
     {
@@ -205,7 +205,7 @@
       "issues": 0,
       "sizeKB": 2530,
       "pushedAt": "2026-12-14T04:28:11Z",
-      "staleDays": 4,
+      "staleDays": 5,
       "license": "MIT",
       "description": "kangyang-digital-twin graduation project",
       "isMirror": false,
@@ -262,7 +262,7 @@
       "issues": 0,
       "sizeKB": 140750,
       "pushedAt": "2026-11-27T03:32:26Z",
-      "staleDays": 21,
+      "staleDays": 22,
       "license": "MIT",
       "description": "Mirror of morluto/rea",
       "isMirror": true,
@@ -282,7 +282,7 @@
       "issues": 0,
       "sizeKB": 1958,
       "pushedAt": "2026-11-12T06:20:06Z",
-      "staleDays": 36,
+      "staleDays": 37,
       "license": "MIT",
       "description": "Security Research Toolkit and HackSkills Knowledge Base - Authorized Penetration Testing, Bug Bounty, Web/API Security",
       "isMirror": false,
@@ -301,7 +301,7 @@
       "issues": 0,
       "sizeKB": 218,
       "pushedAt": "2026-11-12T05:33:32Z",
-      "staleDays": 36,
+      "staleDays": 37,
       "license": "MIT",
       "description": "中文大模型学习笔记:MLY 与大模型基础系列的图文深度总结、要点提炼与多轮验证版整理。个人学习总结,欢迎斧正。",
       "isMirror": false,
@@ -320,7 +320,7 @@
       "issues": 0,
       "sizeKB": 9,
       "pushedAt": "2026-11-12T05:07:53Z",
-      "staleDays": 36,
+      "staleDays": 37,
       "license": "MIT",
       "description": "AI / Agent 学习记录与开源项目笔记。Markdown 写作，Jekyll + GitHub Pages 自动发布。",
       "isMirror": false,
@@ -450,7 +450,7 @@
     {
       "name": "cve-poc",
       "url": "https://github.com/123caiji/cve-poc",
-      "pushedAt": "2026-12-18T05:10:47Z"
+      "pushedAt": "2026-12-19T05:11:05Z"
     },
     {
       "name": "agentharbor",
