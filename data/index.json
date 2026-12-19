@@ -4,7 +4,7 @@
   "owner": "deepseek-ai",
   "name": "deepseek-harness",
   "url": "https://github.com/deepseek-ai/deepseek-harness",
-  "stars": 296981,
+  "stars": 297322,
   "lang": "TypeScript",
   "desc": "DeepSeek Harness: Everything is a Plugin.",
   "topics": [
@@ -271,6 +271,28 @@
   "note": "给 Agent 加长期记忆与知识图谱的 DSH 插件（图记忆 + 向量检索 + token 优化）。"
  },
  {
+  "section": "我的项目",
+  "owner": "123caiji",
+  "name": "ai-world",
+  "url": "https://github.com/123caiji/ai-world",
+  "stars": 5,
+  "lang": "JavaScript",
+  "desc": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
+  "topics": [
+   "ai",
+   "ai-news",
+   "automation",
+   "deepseek-harness",
+   "github-pages",
+   "intelligence",
+   "llm",
+   "news-aggregator",
+   "osint",
+   "rss"
+  ],
+  "note": "纯 GitHub Actions 的 AI 情报雷达：20 个公开源 + GitHub 四榜 + 插件 diff，产出静态站与 RSS，零依赖零成本。"
+ },
+ {
   "section": "DeepSeek Harness 插件生态",
   "owner": "zp-home",
   "name": "dsh-weixin-clawbot",
@@ -301,6 +323,8 @@
   "lang": "Go",
   "desc": "AI-aware defensive honeypot for observing autonomous AI agents and other attackers across HTTP, SSH, MCP, and OpenAI-compatible decoys. Encrypted evidence, planted-credential correlation, and hub-and-node deployment; behavioral clues are not proof of AI identity.",
   "topics": [
+   "ai-agent-security",
+   "ai-honeypot",
    "canary",
    "deception",
    "decoy",
@@ -318,28 +342,6 @@
    "threat-intelligence"
   ],
   "note": "Go 蜜罐：伪装成内部小业务（HTTP/SSH/假 OpenAI API/可选 MCP），拿加密证据 + 种植凭据串联，中心 + 最多 20 节点。明确不是 AI 鉴定器。"
- },
- {
-  "section": "我的项目",
-  "owner": "123caiji",
-  "name": "ai-world",
-  "url": "https://github.com/123caiji/ai-world",
-  "stars": 4,
-  "lang": "JavaScript",
-  "desc": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
-  "topics": [
-   "ai",
-   "ai-news",
-   "automation",
-   "deepseek-harness",
-   "github-pages",
-   "intelligence",
-   "llm",
-   "news-aggregator",
-   "osint",
-   "rss"
-  ],
-  "note": "纯 GitHub Actions 的 AI 情报雷达：20 个公开源 + GitHub 四榜 + 插件 diff，产出静态站与 RSS，零依赖零成本。"
  },
  {
   "section": "代码审计与安全学习",
