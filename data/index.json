@@ -4,7 +4,7 @@
   "owner": "deepseek-ai",
   "name": "deepseek-harness",
   "url": "https://github.com/deepseek-ai/deepseek-harness",
-  "stars": 297667,
+  "stars": 297752,
   "lang": "TypeScript",
   "desc": "DeepSeek Harness: Everything is a Plugin.",
   "topics": [
@@ -73,7 +73,7 @@
   "owner": "Coff0xc",
   "name": "catchclaw",
   "url": "https://github.com/Coff0xc/catchclaw",
-  "stars": 34,
+  "stars": 35,
   "lang": "Go",
   "desc": "Authorized AI/LLM platform assessment in Go (MIT). Version, module count, and platform profiles are in the README. Written authorization required for every target.",
   "topics": [
@@ -124,7 +124,7 @@
   "owner": "Coff0xc",
   "name": "LLM-Security-Assessment-Framework",
   "url": "https://github.com/Coff0xc/LLM-Security-Assessment-Framework",
-  "stars": 27,
+  "stars": 28,
   "lang": "Python",
   "desc": "FORGEDAN — An Evolutionary Framework for LLM Security Assessment | 6 Attack Methods | 18 Model Adapters | Vue 3 Dashboard | Web Security Scanning",
   "topics": [
