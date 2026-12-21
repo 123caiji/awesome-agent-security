@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:35:15.933Z",
+  "generatedAt": "2026-12-21T09:39:14.342Z",
   "owner": "123caiji",
   "profile": {
     "followers": 6,
@@ -12,13 +12,13 @@
     "stars": 27,
     "openIssues": 0,
     "active7d": 5,
-    "commits7d": 108,
+    "commits7d": 109,
     "wikiOn": 1,
     "blocking": 0,
     "suggestions": 5
   },
   "trend": {
-    "since": "2026-12-20T08:44:19.529Z",
+    "since": "2026-12-21T05:35:15.933Z",
     "changes": [
       {
         "key": "repos",
@@ -44,16 +44,16 @@
       {
         "key": "active7d",
         "label": "近 7 天活跃仓库",
-        "before": 6,
+        "before": 5,
         "after": 5,
-        "delta": -1
+        "delta": 0
       },
       {
         "key": "commits7d",
         "label": "近 7 天提交",
-        "before": 111,
-        "after": 108,
-        "delta": -3
+        "before": 108,
+        "after": 109,
+        "delta": 1
       },
       {
         "key": "blocking",
@@ -108,14 +108,33 @@
       "stars": 5,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 48773,
-      "pushedAt": "2026-12-21T05:09:04Z",
+      "sizeKB": 48936,
+      "pushedAt": "2026-12-21T07:55:24Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
       "isMirror": false,
       "hasWiki": false,
       "commits7d": 61,
+      "archived": false,
+      "isProfile": false,
+      "defaultBranch": "main"
+    },
+    {
+      "name": "awesome-agent-security",
+      "url": "https://github.com/123caiji/awesome-agent-security",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "issues": 0,
+      "sizeKB": 462,
+      "pushedAt": "2026-12-21T05:36:13Z",
+      "staleDays": 0,
+      "license": "MIT",
+      "description": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
+      "isMirror": false,
+      "hasWiki": false,
+      "commits7d": 27,
       "archived": false,
       "isProfile": false,
       "defaultBranch": "main"
@@ -153,26 +172,7 @@
       "description": "白名单内的狩猎自动化：只打公开授权靶场（scanme/vulnweb），限速 + 非侵入模板，不扫自有资产。",
       "isMirror": false,
       "hasWiki": false,
-      "commits7d": 2,
-      "archived": false,
-      "isProfile": false,
-      "defaultBranch": "main"
-    },
-    {
-      "name": "awesome-agent-security",
-      "url": "https://github.com/123caiji/awesome-agent-security",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "issues": 0,
-      "sizeKB": 455,
-      "pushedAt": "2026-12-20T09:18:46Z",
-      "staleDays": 0,
-      "license": "MIT",
-      "description": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
-      "isMirror": false,
-      "hasWiki": false,
-      "commits7d": 25,
+      "commits7d": 1,
       "archived": false,
       "isProfile": false,
       "defaultBranch": "main"
@@ -282,7 +282,7 @@
       "issues": 0,
       "sizeKB": 1958,
       "pushedAt": "2026-11-12T06:20:06Z",
-      "staleDays": 38,
+      "staleDays": 39,
       "license": "MIT",
       "description": "Security Research Toolkit and HackSkills Knowledge Base - Authorized Penetration Testing, Bug Bounty, Web/API Security",
       "isMirror": false,
@@ -358,7 +358,7 @@
       "issues": 0,
       "sizeKB": 9316,
       "pushedAt": "2026-11-05T09:36:09Z",
-      "staleDays": 45,
+      "staleDays": 46,
       "license": "Apache-2.0",
       "description": "Mirror of storytold/craft-anything",
       "isMirror": true,
@@ -377,7 +377,7 @@
       "issues": 0,
       "sizeKB": 28533,
       "pushedAt": "2026-11-04T08:36:40Z",
-      "staleDays": 46,
+      "staleDays": 47,
       "license": "MIT",
       "description": "Autonomous pentest legion — AI commander + worker swarm + layered fact-intent graph (copy of N1nEmAn/sapper-v2)",
       "isMirror": false,
