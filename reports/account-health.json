@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:54:56.680Z",
+  "generatedAt": "2026-12-22T09:32:29.520Z",
   "owner": "123caiji",
   "profile": {
     "followers": 6,
@@ -12,13 +12,13 @@
     "stars": 27,
     "openIssues": 0,
     "active7d": 5,
-    "commits7d": 110,
+    "commits7d": 112,
     "wikiOn": 1,
     "blocking": 0,
     "suggestions": 5
   },
   "trend": {
-    "since": "2026-12-21T09:39:14.342Z",
+    "since": "2026-12-22T03:54:56.680Z",
     "changes": [
       {
         "key": "repos",
@@ -51,9 +51,9 @@
       {
         "key": "commits7d",
         "label": "近 7 天提交",
-        "before": 109,
-        "after": 110,
-        "delta": 1
+        "before": 110,
+        "after": 112,
+        "delta": 2
       },
       {
         "key": "blocking",
@@ -108,8 +108,8 @@
       "stars": 5,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 50350,
-      "pushedAt": "2026-12-22T03:15:33Z",
+      "sizeKB": 50500,
+      "pushedAt": "2026-12-22T08:47:54Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
@@ -128,7 +128,7 @@
       "forks": 0,
       "issues": 0,
       "sizeKB": 292,
-      "pushedAt": "2026-12-22T02:18:26Z",
+      "pushedAt": "2026-12-22T05:09:48Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "GitHub profile README with live stats and an auto-generated contribution snake.",
@@ -146,14 +146,14 @@
       "stars": 1,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 327,
-      "pushedAt": "2026-12-21T10:29:40Z",
+      "sizeKB": 328,
+      "pushedAt": "2026-12-22T03:55:54Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
       "isMirror": false,
       "hasWiki": false,
-      "commits7d": 27,
+      "commits7d": 29,
       "archived": false,
       "isProfile": false,
       "defaultBranch": "main"
@@ -205,7 +205,7 @@
       "issues": 0,
       "sizeKB": 2530,
       "pushedAt": "2026-12-14T04:28:11Z",
-      "staleDays": 7,
+      "staleDays": 8,
       "license": "MIT",
       "description": "kangyang-digital-twin graduation project",
       "isMirror": false,
@@ -282,7 +282,7 @@
       "issues": 0,
       "sizeKB": 1958,
       "pushedAt": "2026-11-12T06:20:06Z",
-      "staleDays": 39,
+      "staleDays": 40,
       "license": "MIT",
       "description": "Security Research Toolkit and HackSkills Knowledge Base - Authorized Penetration Testing, Bug Bounty, Web/API Security",
       "isMirror": false,
@@ -301,7 +301,7 @@
       "issues": 0,
       "sizeKB": 218,
       "pushedAt": "2026-11-12T05:33:32Z",
-      "staleDays": 39,
+      "staleDays": 40,
       "license": "MIT",
       "description": "中文大模型学习笔记:MLY 与大模型基础系列的图文深度总结、要点提炼与多轮验证版整理。个人学习总结,欢迎斧正。",
       "isMirror": false,
@@ -320,7 +320,7 @@
       "issues": 0,
       "sizeKB": 9,
       "pushedAt": "2026-11-12T05:07:53Z",
-      "staleDays": 39,
+      "staleDays": 40,
       "license": "MIT",
       "description": "AI / Agent 学习记录与开源项目笔记。Markdown 写作，Jekyll + GitHub Pages 自动发布。",
       "isMirror": false,
@@ -377,7 +377,7 @@
       "issues": 0,
       "sizeKB": 28533,
       "pushedAt": "2026-11-04T08:36:40Z",
-      "staleDays": 47,
+      "staleDays": 48,
       "license": "MIT",
       "description": "Autonomous pentest legion — AI commander + worker swarm + layered fact-intent graph (copy of N1nEmAn/sapper-v2)",
       "isMirror": false,
@@ -450,7 +450,7 @@
     {
       "name": "cve-poc",
       "url": "https://github.com/123caiji/cve-poc",
-      "pushedAt": "2026-12-21T10:38:43Z"
+      "pushedAt": "2026-12-22T05:12:21Z"
     },
     {
       "name": "agentharbor",
