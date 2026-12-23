@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:28:04.469Z",
+  "generatedAt": "2026-12-23T09:05:16.212Z",
   "owner": "123caiji",
   "profile": {
     "followers": 6,
@@ -12,13 +12,13 @@
     "stars": 27,
     "openIssues": 2,
     "active7d": 5,
-    "commits7d": 110,
+    "commits7d": 106,
     "wikiOn": 1,
     "blocking": 0,
     "suggestions": 6
   },
   "trend": {
-    "since": "2026-12-22T09:32:29.520Z",
+    "since": "2026-12-23T00:28:04.469Z",
     "changes": [
       {
         "key": "repos",
@@ -37,9 +37,9 @@
       {
         "key": "openIssues",
         "label": "未关闭 issue/PR",
-        "before": 0,
+        "before": 2,
         "after": 2,
-        "delta": 2
+        "delta": 0
       },
       {
         "key": "active7d",
@@ -51,9 +51,9 @@
       {
         "key": "commits7d",
         "label": "近 7 天提交",
-        "before": 112,
-        "after": 110,
-        "delta": -2
+        "before": 110,
+        "after": 106,
+        "delta": -4
       },
       {
         "key": "blocking",
@@ -65,9 +65,9 @@
       {
         "key": "suggestions",
         "label": "建议项",
-        "before": 5,
+        "before": 6,
         "after": 6,
-        "delta": 1
+        "delta": 0
       }
     ]
   },
@@ -75,7 +75,7 @@
   "suggestions": [
     {
       "repo": "ai-world",
-      "problem": "体积记录 50 MB，但当前 HEAD 只有 17.1 MB",
+      "problem": "体积记录 50 MB，但当前 HEAD 只有 17.2 MB",
       "advice": "历史已重写，等 GitHub 服务端回收（可主动联系支持加速），无需再处理"
     },
     {
@@ -113,8 +113,8 @@
       "stars": 5,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 51237,
-      "pushedAt": "2026-12-22T22:38:10Z",
+      "sizeKB": 51505,
+      "pushedAt": "2026-12-23T06:55:34Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
@@ -124,7 +124,7 @@
       "archived": false,
       "isProfile": false,
       "defaultBranch": "main",
-      "headKB": 17546
+      "headKB": 17663
     },
     {
       "name": "123caiji",
@@ -133,16 +133,35 @@
       "stars": 0,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 295,
-      "pushedAt": "2026-12-22T18:38:29Z",
+      "sizeKB": 299,
+      "pushedAt": "2026-12-23T04:26:44Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "GitHub profile README with live stats and an auto-generated contribution snake.",
       "isMirror": false,
       "hasWiki": false,
-      "commits7d": 13,
+      "commits7d": 14,
       "archived": false,
       "isProfile": true,
+      "defaultBranch": "main"
+    },
+    {
+      "name": "awesome-agent-security",
+      "url": "https://github.com/123caiji/awesome-agent-security",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "issues": 0,
+      "sizeKB": 341,
+      "pushedAt": "2026-12-23T00:28:55Z",
+      "staleDays": 0,
+      "license": "MIT",
+      "description": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
+      "isMirror": false,
+      "hasWiki": false,
+      "commits7d": 28,
+      "archived": false,
+      "isProfile": false,
       "defaultBranch": "main"
     },
     {
@@ -184,25 +203,6 @@
       "defaultBranch": "main"
     },
     {
-      "name": "awesome-agent-security",
-      "url": "https://github.com/123caiji/awesome-agent-security",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "issues": 0,
-      "sizeKB": 335,
-      "pushedAt": "2026-12-22T10:08:14Z",
-      "staleDays": 0,
-      "license": "MIT",
-      "description": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
-      "isMirror": false,
-      "hasWiki": false,
-      "commits7d": 28,
-      "archived": false,
-      "isProfile": false,
-      "defaultBranch": "main"
-    },
-    {
       "name": "hunt-lab",
       "url": "https://github.com/123caiji/hunt-lab",
       "language": "JavaScript",
@@ -235,7 +235,7 @@
       "description": "Typorea — a next-generation Markdown editor (MarkText fork)",
       "isMirror": false,
       "hasWiki": true,
-      "commits7d": 7,
+      "commits7d": 2,
       "archived": false,
       "isProfile": false,
       "defaultBranch": "main"
@@ -268,7 +268,7 @@
       "issues": 0,
       "sizeKB": 140750,
       "pushedAt": "2026-11-27T03:32:26Z",
-      "staleDays": 25,
+      "staleDays": 26,
       "license": "MIT",
       "description": "Mirror of morluto/rea",
       "isMirror": true,
@@ -288,7 +288,7 @@
       "issues": 0,
       "sizeKB": 1958,
       "pushedAt": "2026-11-12T06:20:06Z",
-      "staleDays": 40,
+      "staleDays": 41,
       "license": "MIT",
       "description": "Security Research Toolkit and HackSkills Knowledge Base - Authorized Penetration Testing, Bug Bounty, Web/API Security",
       "isMirror": false,
@@ -307,7 +307,7 @@
       "issues": 0,
       "sizeKB": 218,
       "pushedAt": "2026-11-12T05:33:32Z",
-      "staleDays": 40,
+      "staleDays": 41,
       "license": "MIT",
       "description": "中文大模型学习笔记:MLY 与大模型基础系列的图文深度总结、要点提炼与多轮验证版整理。个人学习总结,欢迎斧正。",
       "isMirror": false,
@@ -326,7 +326,7 @@
       "issues": 0,
       "sizeKB": 9,
       "pushedAt": "2026-11-12T05:07:53Z",
-      "staleDays": 40,
+      "staleDays": 41,
       "license": "MIT",
       "description": "AI / Agent 学习记录与开源项目笔记。Markdown 写作，Jekyll + GitHub Pages 自动发布。",
       "isMirror": false,
@@ -383,7 +383,7 @@
       "issues": 0,
       "sizeKB": 28533,
       "pushedAt": "2026-11-04T08:36:40Z",
-      "staleDays": 48,
+      "staleDays": 49,
       "license": "MIT",
       "description": "Autonomous pentest legion — AI commander + worker swarm + layered fact-intent graph (copy of N1nEmAn/sapper-v2)",
       "isMirror": false,
@@ -456,7 +456,7 @@
     {
       "name": "cve-poc",
       "url": "https://github.com/123caiji/cve-poc",
-      "pushedAt": "2026-12-22T05:12:21Z"
+      "pushedAt": "2026-12-23T05:10:53Z"
     },
     {
       "name": "agentharbor",
