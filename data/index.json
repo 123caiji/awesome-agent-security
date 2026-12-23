@@ -4,7 +4,7 @@
   "owner": "deepseek-ai",
   "name": "deepseek-harness",
   "url": "https://github.com/deepseek-ai/deepseek-harness",
-  "stars": 298830,
+  "stars": 299040,
   "lang": "TypeScript",
   "desc": "DeepSeek Harness: Everything is a Plugin.",
   "topics": [
@@ -20,7 +20,7 @@
   "owner": "Coff0xc",
   "name": "AutoRedTeam-Orchestrator",
   "url": "https://github.com/Coff0xc/AutoRedTeam-Orchestrator",
-  "stars": 279,
+  "stars": 280,
   "lang": "Python",
   "desc": "Local MCP/AI attack-surface audit and authorized-engagement evidence gate",
   "topics": [
@@ -293,33 +293,11 @@
   "note": "纯 GitHub Actions 的 AI 情报雷达：20 个公开源 + GitHub 四榜 + 插件 diff，产出静态站与 RSS，零依赖零成本。"
  },
  {
-  "section": "DeepSeek Harness 插件生态",
-  "owner": "zp-home",
-  "name": "dsh-weixin-clawbot",
-  "url": "https://github.com/zp-home/dsh-weixin-clawbot",
-  "stars": 4,
-  "lang": "JavaScript",
-  "desc": "Phone-to-DSH control through Tencent's official Weixin ClawBot/iLink channel | 基于腾讯官方微信 ClawBot/iLink 的 DSH 手机远程控制插件",
-  "topics": [
-   "agent-skills",
-   "clawbot",
-   "deepseek-harness",
-   "dsh",
-   "dsh-plugin",
-   "ilink",
-   "remote-control",
-   "skills-sh",
-   "wechat",
-   "weixin"
-  ],
-  "note": "把微信接入 DeepSeek Harness 的桥接插件。"
- },
- {
   "section": "AI 安全与红队工具",
   "owner": "Coff0xc",
   "name": "agentharbor",
   "url": "https://github.com/Coff0xc/agentharbor",
-  "stars": 4,
+  "stars": 5,
   "lang": "Go",
   "desc": "AI-aware defensive honeypot for observing autonomous AI agents and other attackers across HTTP, SSH, MCP, and OpenAI-compatible decoys. Encrypted evidence, planted-credential correlation, and hub-and-node deployment; behavioral clues are not proof of AI identity.",
   "topics": [
@@ -342,6 +320,28 @@
    "threat-intelligence"
   ],
   "note": "Go 蜜罐：伪装成内部小业务（HTTP/SSH/假 OpenAI API/可选 MCP），拿加密证据 + 种植凭据串联，中心 + 最多 20 节点。明确不是 AI 鉴定器。"
+ },
+ {
+  "section": "DeepSeek Harness 插件生态",
+  "owner": "zp-home",
+  "name": "dsh-weixin-clawbot",
+  "url": "https://github.com/zp-home/dsh-weixin-clawbot",
+  "stars": 4,
+  "lang": "JavaScript",
+  "desc": "Phone-to-DSH control through Tencent's official Weixin ClawBot/iLink channel | 基于腾讯官方微信 ClawBot/iLink 的 DSH 手机远程控制插件",
+  "topics": [
+   "agent-skills",
+   "clawbot",
+   "deepseek-harness",
+   "dsh",
+   "dsh-plugin",
+   "ilink",
+   "remote-control",
+   "skills-sh",
+   "wechat",
+   "weixin"
+  ],
+  "note": "把微信接入 DeepSeek Harness 的桥接插件。"
  },
  {
   "section": "代码审计与安全学习",
