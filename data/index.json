@@ -4,7 +4,7 @@
   "owner": "deepseek-ai",
   "name": "deepseek-harness",
   "url": "https://github.com/deepseek-ai/deepseek-harness",
-  "stars": 299884,
+  "stars": 300103,
   "lang": "TypeScript",
   "desc": "DeepSeek Harness: Everything is a Plugin.",
   "topics": [
@@ -239,6 +239,35 @@
   "note": "Go 写的证据驱动自主红队 Agent，面向授权渗透测试。"
  },
  {
+  "section": "AI 安全与红队工具",
+  "owner": "Coff0xc",
+  "name": "agentharbor",
+  "url": "https://github.com/Coff0xc/agentharbor",
+  "stars": 7,
+  "lang": "Go",
+  "desc": "AI-aware defensive honeypot for observing autonomous AI agents and other attackers across HTTP, SSH, MCP, and OpenAI-compatible decoys. Encrypted evidence, planted-credential correlation, and hub-and-node deployment; behavioral clues are not proof of AI identity.",
+  "topics": [
+   "ai-agent-security",
+   "ai-honeypot",
+   "canary",
+   "deception",
+   "decoy",
+   "docker",
+   "golang",
+   "honeypot",
+   "http",
+   "incident-response",
+   "llm",
+   "mcp",
+   "openai",
+   "security",
+   "ssh",
+   "threat-hunting",
+   "threat-intelligence"
+  ],
+  "note": "Go 蜜罐：伪装成内部小业务（HTTP/SSH/假 OpenAI API/可选 MCP），拿加密证据 + 种植凭据串联，中心 + 最多 20 节点。明确不是 AI 鉴定器。"
+ },
+ {
   "section": "我的项目",
   "owner": "123caiji",
   "name": "dsh-memory-toolkit",
@@ -291,35 +320,6 @@
    "rss"
   ],
   "note": "纯 GitHub Actions 的 AI 情报雷达：20 个公开源 + GitHub 四榜 + 插件 diff，产出静态站与 RSS，零依赖零成本。"
- },
- {
-  "section": "AI 安全与红队工具",
-  "owner": "Coff0xc",
-  "name": "agentharbor",
-  "url": "https://github.com/Coff0xc/agentharbor",
-  "stars": 5,
-  "lang": "Go",
-  "desc": "AI-aware defensive honeypot for observing autonomous AI agents and other attackers across HTTP, SSH, MCP, and OpenAI-compatible decoys. Encrypted evidence, planted-credential correlation, and hub-and-node deployment; behavioral clues are not proof of AI identity.",
-  "topics": [
-   "ai-agent-security",
-   "ai-honeypot",
-   "canary",
-   "deception",
-   "decoy",
-   "docker",
-   "golang",
-   "honeypot",
-   "http",
-   "incident-response",
-   "llm",
-   "mcp",
-   "openai",
-   "security",
-   "ssh",
-   "threat-hunting",
-   "threat-intelligence"
-  ],
-  "note": "Go 蜜罐：伪装成内部小业务（HTTP/SSH/假 OpenAI API/可选 MCP），拿加密证据 + 种植凭据串联，中心 + 最多 20 节点。明确不是 AI 鉴定器。"
  },
  {
   "section": "DeepSeek Harness 插件生态",
