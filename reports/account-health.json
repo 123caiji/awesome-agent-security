@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T02:33:06.764Z",
+  "generatedAt": "2026-12-25T09:29:41.442Z",
   "owner": "123caiji",
   "profile": {
     "followers": 6,
@@ -12,13 +12,13 @@
     "stars": 27,
     "openIssues": 2,
     "active7d": 4,
-    "commits7d": 104,
+    "commits7d": 103,
     "wikiOn": 1,
     "blocking": 0,
     "suggestions": 6
   },
   "trend": {
-    "since": "2026-12-24T09:20:59.182Z",
+    "since": "2026-12-25T02:33:06.764Z",
     "changes": [
       {
         "key": "repos",
@@ -51,9 +51,9 @@
       {
         "key": "commits7d",
         "label": "近 7 天提交",
-        "before": 103,
-        "after": 104,
-        "delta": 1
+        "before": 104,
+        "after": 103,
+        "delta": -1
       },
       {
         "key": "blocking",
@@ -75,7 +75,7 @@
   "suggestions": [
     {
       "repo": "ai-world",
-      "problem": "体积记录 52 MB，但当前 HEAD 只有 17.6 MB",
+      "problem": "体积记录 52 MB，但当前 HEAD 只有 17.7 MB",
       "advice": "历史已重写，等 GitHub 服务端回收（可主动联系支持加速），无需再处理"
     },
     {
@@ -113,8 +113,8 @@
       "stars": 5,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 53378,
-      "pushedAt": "2026-12-25T00:22:05Z",
+      "sizeKB": 53534,
+      "pushedAt": "2026-12-25T08:39:26Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
@@ -124,7 +124,7 @@
       "archived": false,
       "isProfile": false,
       "defaultBranch": "main",
-      "headKB": 18048
+      "headKB": 18116
     },
     {
       "name": "123caiji",
@@ -133,8 +133,8 @@
       "stars": 0,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 310,
-      "pushedAt": "2026-12-24T18:11:23Z",
+      "sizeKB": 314,
+      "pushedAt": "2026-12-25T06:43:58Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "GitHub profile README with live stats and an auto-generated contribution snake.",
@@ -152,14 +152,14 @@
       "stars": 1,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 360,
-      "pushedAt": "2026-12-24T10:17:02Z",
+      "sizeKB": 366,
+      "pushedAt": "2026-12-25T02:34:01Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
       "isMirror": false,
       "hasWiki": false,
-      "commits7d": 28,
+      "commits7d": 27,
       "archived": false,
       "isProfile": false,
       "defaultBranch": "main"
@@ -268,7 +268,7 @@
       "issues": 0,
       "sizeKB": 140750,
       "pushedAt": "2026-11-27T03:32:26Z",
-      "staleDays": 27,
+      "staleDays": 28,
       "license": "MIT",
       "description": "Mirror of morluto/rea",
       "isMirror": true,
@@ -288,7 +288,7 @@
       "issues": 0,
       "sizeKB": 1958,
       "pushedAt": "2026-11-12T06:20:06Z",
-      "staleDays": 42,
+      "staleDays": 43,
       "license": "MIT",
       "description": "Security Research Toolkit and HackSkills Knowledge Base - Authorized Penetration Testing, Bug Bounty, Web/API Security",
       "isMirror": false,
@@ -307,7 +307,7 @@
       "issues": 0,
       "sizeKB": 218,
       "pushedAt": "2026-11-12T05:33:32Z",
-      "staleDays": 42,
+      "staleDays": 43,
       "license": "MIT",
       "description": "中文大模型学习笔记:MLY 与大模型基础系列的图文深度总结、要点提炼与多轮验证版整理。个人学习总结,欢迎斧正。",
       "isMirror": false,
@@ -326,7 +326,7 @@
       "issues": 0,
       "sizeKB": 9,
       "pushedAt": "2026-11-12T05:07:53Z",
-      "staleDays": 42,
+      "staleDays": 43,
       "license": "MIT",
       "description": "AI / Agent 学习记录与开源项目笔记。Markdown 写作，Jekyll + GitHub Pages 自动发布。",
       "isMirror": false,
@@ -383,7 +383,7 @@
       "issues": 0,
       "sizeKB": 28533,
       "pushedAt": "2026-11-04T08:36:40Z",
-      "staleDays": 50,
+      "staleDays": 51,
       "license": "MIT",
       "description": "Autonomous pentest legion — AI commander + worker swarm + layered fact-intent graph (copy of N1nEmAn/sapper-v2)",
       "isMirror": false,
@@ -456,7 +456,7 @@
     {
       "name": "cve-poc",
       "url": "https://github.com/123caiji/cve-poc",
-      "pushedAt": "2026-12-24T05:10:52Z"
+      "pushedAt": "2026-12-25T05:11:05Z"
     },
     {
       "name": "agentharbor",
