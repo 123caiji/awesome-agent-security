@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T09:29:41.442Z",
+  "generatedAt": "2026-12-26T02:57:56.706Z",
   "owner": "123caiji",
   "profile": {
     "followers": 6,
@@ -11,14 +11,14 @@
     "forks": 51,
     "stars": 27,
     "openIssues": 2,
-    "active7d": 4,
-    "commits7d": 103,
+    "active7d": 5,
+    "commits7d": 104,
     "wikiOn": 1,
     "blocking": 0,
     "suggestions": 6
   },
   "trend": {
-    "since": "2026-12-25T02:33:06.764Z",
+    "since": "2026-12-25T09:29:41.442Z",
     "changes": [
       {
         "key": "repos",
@@ -45,15 +45,15 @@
         "key": "active7d",
         "label": "近 7 天活跃仓库",
         "before": 4,
-        "after": 4,
-        "delta": 0
+        "after": 5,
+        "delta": 1
       },
       {
         "key": "commits7d",
         "label": "近 7 天提交",
-        "before": 104,
-        "after": 103,
-        "delta": -1
+        "before": 103,
+        "after": 104,
+        "delta": 1
       },
       {
         "key": "blocking",
@@ -75,7 +75,7 @@
   "suggestions": [
     {
       "repo": "ai-world",
-      "problem": "体积记录 52 MB，但当前 HEAD 只有 17.7 MB",
+      "problem": "体积记录 54 MB，但当前 HEAD 只有 17.8 MB",
       "advice": "历史已重写，等 GitHub 服务端回收（可主动联系支持加速），无需再处理"
     },
     {
@@ -107,24 +107,23 @@
   "openThreads": [],
   "own": [
     {
-      "name": "ai-world",
-      "url": "https://github.com/123caiji/ai-world",
-      "language": "JavaScript",
-      "stars": 5,
+      "name": "tama",
+      "url": "https://github.com/123caiji/tama",
+      "language": "C++",
+      "stars": 1,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 53534,
-      "pushedAt": "2026-12-25T08:39:26Z",
+      "sizeKB": 4402,
+      "pushedAt": "2026-12-26T02:49:25Z",
       "staleDays": 0,
       "license": "MIT",
-      "description": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
+      "description": "Tama · Windows 桌面猫：键帽气泡 + DSH 状态联动 + 数据驱动皮肤（单文件原生 / 零依赖 / 离线）",
       "isMirror": false,
       "hasWiki": false,
-      "commits7d": 61,
+      "commits7d": 1,
       "archived": false,
       "isProfile": false,
-      "defaultBranch": "main",
-      "headKB": 18116
+      "defaultBranch": "main"
     },
     {
       "name": "123caiji",
@@ -133,8 +132,8 @@
       "stars": 0,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 314,
-      "pushedAt": "2026-12-25T06:43:58Z",
+      "sizeKB": 321,
+      "pushedAt": "2026-12-26T01:28:51Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "GitHub profile README with live stats and an auto-generated contribution snake.",
@@ -146,14 +145,34 @@
       "defaultBranch": "main"
     },
     {
+      "name": "ai-world",
+      "url": "https://github.com/123caiji/ai-world",
+      "language": "JavaScript",
+      "stars": 5,
+      "forks": 0,
+      "issues": 0,
+      "sizeKB": 55142,
+      "pushedAt": "2026-12-26T01:12:50Z",
+      "staleDays": 0,
+      "license": "MIT",
+      "description": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
+      "isMirror": false,
+      "hasWiki": false,
+      "commits7d": 61,
+      "archived": false,
+      "isProfile": false,
+      "defaultBranch": "main",
+      "headKB": 18217
+    },
+    {
       "name": "awesome-agent-security",
       "url": "https://github.com/123caiji/awesome-agent-security",
       "language": "JavaScript",
       "stars": 1,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 366,
-      "pushedAt": "2026-12-25T02:34:01Z",
+      "sizeKB": 373,
+      "pushedAt": "2026-12-25T10:26:37Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
@@ -173,7 +192,7 @@
       "issues": 1,
       "sizeKB": 2553,
       "pushedAt": "2026-12-22T14:15:18Z",
-      "staleDays": 2,
+      "staleDays": 3,
       "license": "MIT",
       "description": "kangyang-digital-twin graduation project",
       "isMirror": false,
@@ -192,7 +211,7 @@
       "issues": 1,
       "sizeKB": 1729,
       "pushedAt": "2026-12-22T14:11:30Z",
-      "staleDays": 2,
+      "staleDays": 3,
       "license": "MIT",
       "description": "Memory and token-optimization plugin toolkit for DeepSeek Harness: cross-session knowledge graph memory + five-layer token-saving orchestration.",
       "isMirror": false,
@@ -211,7 +230,7 @@
       "issues": 0,
       "sizeKB": 63,
       "pushedAt": "2026-12-20T23:55:00Z",
-      "staleDays": 4,
+      "staleDays": 5,
       "license": "MIT",
       "description": "白名单内的狩猎自动化：只打公开授权靶场（scanme/vulnweb），限速 + 非侵入模板，不扫自有资产。",
       "isMirror": false,
@@ -230,30 +249,11 @@
       "issues": 0,
       "sizeKB": 27451,
       "pushedAt": "2026-12-16T12:20:38Z",
-      "staleDays": 8,
+      "staleDays": 9,
       "license": "MIT",
       "description": "Typorea — a next-generation Markdown editor (MarkText fork)",
       "isMirror": false,
       "hasWiki": true,
-      "commits7d": 0,
-      "archived": false,
-      "isProfile": false,
-      "defaultBranch": "main"
-    },
-    {
-      "name": "tama",
-      "url": "https://github.com/123caiji/tama",
-      "language": "C++",
-      "stars": 1,
-      "forks": 0,
-      "issues": 0,
-      "sizeKB": 4402,
-      "pushedAt": "2026-11-30T09:40:51Z",
-      "staleDays": 24,
-      "license": "MIT",
-      "description": "Tama · Windows 桌面猫：键帽气泡 + DSH 状态联动 + 数据驱动皮肤（单文件原生 / 零依赖 / 离线）",
-      "isMirror": false,
-      "hasWiki": false,
       "commits7d": 0,
       "archived": false,
       "isProfile": false,
@@ -345,7 +345,7 @@
       "issues": 0,
       "sizeKB": 6004,
       "pushedAt": "2026-11-05T10:26:42Z",
-      "staleDays": 49,
+      "staleDays": 50,
       "license": "NOASSERTION",
       "description": "镜像：Agensh 论文项目页（arXiv:2609.26781，Microsoft Research），非原作者仓库",
       "isMirror": true,
@@ -364,7 +364,7 @@
       "issues": 0,
       "sizeKB": 9316,
       "pushedAt": "2026-11-05T09:36:09Z",
-      "staleDays": 49,
+      "staleDays": 50,
       "license": "Apache-2.0",
       "description": "Mirror of storytold/craft-anything",
       "isMirror": true,
@@ -402,7 +402,7 @@
       "issues": 0,
       "sizeKB": 267750,
       "pushedAt": "2026-10-29T12:36:30Z",
-      "staleDays": 56,
+      "staleDays": 57,
       "license": "MIT",
       "description": "基于 STM32 的物联网智能家居与环境监测项目集合:智能家居控制系统(STM32F103)、LoRa 环境监测网络、FreeRTOS 工程、电路图与元器件清单,附 IoT 平台从 0 到 1 构建指南笔记。",
       "isMirror": false,
@@ -422,7 +422,7 @@
       "issues": 0,
       "sizeKB": 5784,
       "pushedAt": "2026-10-29T12:11:31Z",
-      "staleDays": 56,
+      "staleDays": 57,
       "license": "NOASSERTION",
       "description": "中文 AI/LLM Agent 系统学习知识库:15 章从交互入口、MCP 协议、Agent 主体到构建自己的 Agent 全流程,附真实可运行的 LangGraph 实战项目。个人学习总结,欢迎斧正。",
       "isMirror": false,
@@ -441,7 +441,7 @@
       "issues": 0,
       "sizeKB": 20,
       "pushedAt": "2026-10-29T12:10:05Z",
-      "staleDays": 56,
+      "staleDays": 57,
       "license": "MIT",
       "description": "Live cockpit for DeepSeek Harness: what this session is doing right now, what needs you, what it costs (host projection + right-sidebar panel).",
       "isMirror": false,
@@ -454,14 +454,14 @@
   ],
   "forks": [
     {
+      "name": "sahara",
+      "url": "https://github.com/123caiji/sahara",
+      "pushedAt": "2026-12-26T01:39:28Z"
+    },
+    {
       "name": "cve-poc",
       "url": "https://github.com/123caiji/cve-poc",
       "pushedAt": "2026-12-25T05:11:05Z"
-    },
-    {
-      "name": "agentharbor",
-      "url": "https://github.com/123caiji/agentharbor",
-      "pushedAt": "2026-11-30T10:20:16Z"
     },
     {
       "name": "catchclaw",
