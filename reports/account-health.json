@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T02:57:56.706Z",
+  "generatedAt": "2026-12-26T09:03:02.775Z",
   "owner": "123caiji",
   "profile": {
     "followers": 6,
@@ -11,14 +11,14 @@
     "forks": 51,
     "stars": 27,
     "openIssues": 2,
-    "active7d": 5,
-    "commits7d": 104,
+    "active7d": 6,
+    "commits7d": 107,
     "wikiOn": 1,
     "blocking": 0,
     "suggestions": 6
   },
   "trend": {
-    "since": "2026-12-25T09:29:41.442Z",
+    "since": "2026-12-26T02:57:56.706Z",
     "changes": [
       {
         "key": "repos",
@@ -44,16 +44,16 @@
       {
         "key": "active7d",
         "label": "近 7 天活跃仓库",
-        "before": 4,
-        "after": 5,
+        "before": 5,
+        "after": 6,
         "delta": 1
       },
       {
         "key": "commits7d",
         "label": "近 7 天提交",
-        "before": 103,
-        "after": 104,
-        "delta": 1
+        "before": 104,
+        "after": 107,
+        "delta": 3
       },
       {
         "key": "blocking",
@@ -107,23 +107,43 @@
   "openThreads": [],
   "own": [
     {
-      "name": "tama",
-      "url": "https://github.com/123caiji/tama",
-      "language": "C++",
-      "stars": 1,
+      "name": "typorea",
+      "url": "https://github.com/123caiji/typorea",
+      "language": "TypeScript",
+      "stars": 0,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 4402,
-      "pushedAt": "2026-12-26T02:49:25Z",
+      "sizeKB": 27451,
+      "pushedAt": "2026-12-26T08:59:23Z",
       "staleDays": 0,
       "license": "MIT",
-      "description": "Tama · Windows 桌面猫：键帽气泡 + DSH 状态联动 + 数据驱动皮肤（单文件原生 / 零依赖 / 离线）",
+      "description": "Typorea — a next-generation Markdown editor (MarkText fork)",
       "isMirror": false,
-      "hasWiki": false,
-      "commits7d": 1,
+      "hasWiki": true,
+      "commits7d": 3,
       "archived": false,
       "isProfile": false,
       "defaultBranch": "main"
+    },
+    {
+      "name": "ai-world",
+      "url": "https://github.com/123caiji/ai-world",
+      "language": "JavaScript",
+      "stars": 5,
+      "forks": 0,
+      "issues": 0,
+      "sizeKB": 55279,
+      "pushedAt": "2026-12-26T06:44:25Z",
+      "staleDays": 0,
+      "license": "MIT",
+      "description": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
+      "isMirror": false,
+      "hasWiki": false,
+      "commits7d": 60,
+      "archived": false,
+      "isProfile": false,
+      "defaultBranch": "main",
+      "headKB": 18243
     },
     {
       "name": "123caiji",
@@ -133,7 +153,7 @@
       "forks": 0,
       "issues": 0,
       "sizeKB": 321,
-      "pushedAt": "2026-12-26T01:28:51Z",
+      "pushedAt": "2026-12-26T04:11:29Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "GitHub profile README with live stats and an auto-generated contribution snake.",
@@ -145,24 +165,23 @@
       "defaultBranch": "main"
     },
     {
-      "name": "ai-world",
-      "url": "https://github.com/123caiji/ai-world",
-      "language": "JavaScript",
-      "stars": 5,
+      "name": "tama",
+      "url": "https://github.com/123caiji/tama",
+      "language": "C++",
+      "stars": 1,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 55142,
-      "pushedAt": "2026-12-26T01:12:50Z",
+      "sizeKB": 4650,
+      "pushedAt": "2026-12-26T03:37:01Z",
       "staleDays": 0,
       "license": "MIT",
-      "description": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
+      "description": "Tama · Windows 桌面猫：键帽气泡 + DSH 状态联动 + 数据驱动皮肤（单文件原生 / 零依赖 / 离线）",
       "isMirror": false,
       "hasWiki": false,
-      "commits7d": 61,
+      "commits7d": 2,
       "archived": false,
       "isProfile": false,
-      "defaultBranch": "main",
-      "headKB": 18217
+      "defaultBranch": "main"
     },
     {
       "name": "awesome-agent-security",
@@ -171,8 +190,8 @@
       "stars": 1,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 373,
-      "pushedAt": "2026-12-25T10:26:37Z",
+      "sizeKB": 379,
+      "pushedAt": "2026-12-26T02:58:50Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
@@ -241,25 +260,6 @@
       "defaultBranch": "main"
     },
     {
-      "name": "typorea",
-      "url": "https://github.com/123caiji/typorea",
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "issues": 0,
-      "sizeKB": 27451,
-      "pushedAt": "2026-12-16T12:20:38Z",
-      "staleDays": 9,
-      "license": "MIT",
-      "description": "Typorea — a next-generation Markdown editor (MarkText fork)",
-      "isMirror": false,
-      "hasWiki": true,
-      "commits7d": 0,
-      "archived": false,
-      "isProfile": false,
-      "defaultBranch": "main"
-    },
-    {
       "name": "rea",
       "url": "https://github.com/123caiji/rea",
       "language": "TypeScript",
@@ -268,7 +268,7 @@
       "issues": 0,
       "sizeKB": 140750,
       "pushedAt": "2026-11-27T03:32:26Z",
-      "staleDays": 28,
+      "staleDays": 29,
       "license": "MIT",
       "description": "Mirror of morluto/rea",
       "isMirror": true,
@@ -288,7 +288,7 @@
       "issues": 0,
       "sizeKB": 1958,
       "pushedAt": "2026-11-12T06:20:06Z",
-      "staleDays": 43,
+      "staleDays": 44,
       "license": "MIT",
       "description": "Security Research Toolkit and HackSkills Knowledge Base - Authorized Penetration Testing, Bug Bounty, Web/API Security",
       "isMirror": false,
@@ -307,7 +307,7 @@
       "issues": 0,
       "sizeKB": 218,
       "pushedAt": "2026-11-12T05:33:32Z",
-      "staleDays": 43,
+      "staleDays": 44,
       "license": "MIT",
       "description": "中文大模型学习笔记:MLY 与大模型基础系列的图文深度总结、要点提炼与多轮验证版整理。个人学习总结,欢迎斧正。",
       "isMirror": false,
@@ -326,7 +326,7 @@
       "issues": 0,
       "sizeKB": 9,
       "pushedAt": "2026-11-12T05:07:53Z",
-      "staleDays": 43,
+      "staleDays": 44,
       "license": "MIT",
       "description": "AI / Agent 学习记录与开源项目笔记。Markdown 写作，Jekyll + GitHub Pages 自动发布。",
       "isMirror": false,
@@ -383,7 +383,7 @@
       "issues": 0,
       "sizeKB": 28533,
       "pushedAt": "2026-11-04T08:36:40Z",
-      "staleDays": 51,
+      "staleDays": 52,
       "license": "MIT",
       "description": "Autonomous pentest legion — AI commander + worker swarm + layered fact-intent graph (copy of N1nEmAn/sapper-v2)",
       "isMirror": false,
@@ -454,14 +454,14 @@
   ],
   "forks": [
     {
+      "name": "cve-poc",
+      "url": "https://github.com/123caiji/cve-poc",
+      "pushedAt": "2026-12-26T05:13:01Z"
+    },
+    {
       "name": "sahara",
       "url": "https://github.com/123caiji/sahara",
       "pushedAt": "2026-12-26T01:39:28Z"
-    },
-    {
-      "name": "cve-poc",
-      "url": "https://github.com/123caiji/cve-poc",
-      "pushedAt": "2026-12-25T05:11:05Z"
     },
     {
       "name": "catchclaw",
