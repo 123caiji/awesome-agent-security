@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T00:43:31.473Z",
+  "generatedAt": "2026-12-27T09:26:07.284Z",
   "owner": "123caiji",
   "profile": {
     "followers": 6,
@@ -12,13 +12,13 @@
     "stars": 27,
     "openIssues": 3,
     "active7d": 6,
-    "commits7d": 110,
+    "commits7d": 108,
     "wikiOn": 1,
     "blocking": 0,
     "suggestions": 6
   },
   "trend": {
-    "since": "2026-12-26T09:03:02.775Z",
+    "since": "2026-12-27T00:43:31.473Z",
     "changes": [
       {
         "key": "repos",
@@ -37,9 +37,9 @@
       {
         "key": "openIssues",
         "label": "未关闭 issue/PR",
-        "before": 2,
+        "before": 3,
         "after": 3,
-        "delta": 1
+        "delta": 0
       },
       {
         "key": "active7d",
@@ -51,9 +51,9 @@
       {
         "key": "commits7d",
         "label": "近 7 天提交",
-        "before": 107,
-        "after": 110,
-        "delta": 3
+        "before": 110,
+        "after": 108,
+        "delta": -2
       },
       {
         "key": "blocking",
@@ -107,33 +107,14 @@
   "openThreads": [],
   "own": [
     {
-      "name": "kangyang-digital-twin",
-      "url": "https://github.com/123caiji/kangyang-digital-twin",
-      "language": "Vue",
-      "stars": 1,
-      "forks": 0,
-      "issues": 2,
-      "sizeKB": 2553,
-      "pushedAt": "2026-12-27T00:01:42Z",
-      "staleDays": 0,
-      "license": "MIT",
-      "description": "kangyang-digital-twin graduation project",
-      "isMirror": false,
-      "hasWiki": false,
-      "commits7d": 0,
-      "archived": false,
-      "isProfile": false,
-      "defaultBranch": "main"
-    },
-    {
       "name": "ai-world",
       "url": "https://github.com/123caiji/ai-world",
       "language": "JavaScript",
       "stars": 5,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 55888,
-      "pushedAt": "2026-12-26T23:18:06Z",
+      "sizeKB": 56235,
+      "pushedAt": "2026-12-27T07:35:47Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
@@ -143,7 +124,7 @@
       "archived": false,
       "isProfile": false,
       "defaultBranch": "main",
-      "headKB": 18311
+      "headKB": 18380
     },
     {
       "name": "123caiji",
@@ -152,8 +133,8 @@
       "stars": 0,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 322,
-      "pushedAt": "2026-12-26T17:13:41Z",
+      "sizeKB": 343,
+      "pushedAt": "2026-12-27T06:17:39Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "GitHub profile README with live stats and an auto-generated contribution snake.",
@@ -171,14 +152,33 @@
       "stars": 1,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 385,
-      "pushedAt": "2026-12-26T09:54:01Z",
+      "sizeKB": 392,
+      "pushedAt": "2026-12-27T00:44:25Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
       "isMirror": false,
       "hasWiki": false,
-      "commits7d": 28,
+      "commits7d": 26,
+      "archived": false,
+      "isProfile": false,
+      "defaultBranch": "main"
+    },
+    {
+      "name": "kangyang-digital-twin",
+      "url": "https://github.com/123caiji/kangyang-digital-twin",
+      "language": "Vue",
+      "stars": 1,
+      "forks": 0,
+      "issues": 2,
+      "sizeKB": 2575,
+      "pushedAt": "2026-12-27T00:01:42Z",
+      "staleDays": 0,
+      "license": "MIT",
+      "description": "kangyang-digital-twin graduation project",
+      "isMirror": false,
+      "hasWiki": false,
+      "commits7d": 0,
       "archived": false,
       "isProfile": false,
       "defaultBranch": "main"
@@ -192,7 +192,7 @@
       "issues": 0,
       "sizeKB": 27485,
       "pushedAt": "2026-12-26T09:05:20Z",
-      "staleDays": 0,
+      "staleDays": 1,
       "license": "MIT",
       "description": "Typorea — a next-generation Markdown editor (MarkText fork)",
       "isMirror": false,
@@ -211,7 +211,7 @@
       "issues": 0,
       "sizeKB": 4650,
       "pushedAt": "2026-12-26T03:37:01Z",
-      "staleDays": 0,
+      "staleDays": 1,
       "license": "MIT",
       "description": "Tama · Windows 桌面猫：键帽气泡 + DSH 状态联动 + 数据驱动皮肤（单文件原生 / 零依赖 / 离线）",
       "isMirror": false,
@@ -268,7 +268,7 @@
       "issues": 0,
       "sizeKB": 140750,
       "pushedAt": "2026-11-27T03:32:26Z",
-      "staleDays": 29,
+      "staleDays": 30,
       "license": "MIT",
       "description": "Mirror of morluto/rea",
       "isMirror": true,
@@ -288,7 +288,7 @@
       "issues": 0,
       "sizeKB": 1958,
       "pushedAt": "2026-11-12T06:20:06Z",
-      "staleDays": 44,
+      "staleDays": 45,
       "license": "MIT",
       "description": "Security Research Toolkit and HackSkills Knowledge Base - Authorized Penetration Testing, Bug Bounty, Web/API Security",
       "isMirror": false,
@@ -307,7 +307,7 @@
       "issues": 0,
       "sizeKB": 218,
       "pushedAt": "2026-11-12T05:33:32Z",
-      "staleDays": 44,
+      "staleDays": 45,
       "license": "MIT",
       "description": "中文大模型学习笔记:MLY 与大模型基础系列的图文深度总结、要点提炼与多轮验证版整理。个人学习总结,欢迎斧正。",
       "isMirror": false,
@@ -326,7 +326,7 @@
       "issues": 0,
       "sizeKB": 9,
       "pushedAt": "2026-11-12T05:07:53Z",
-      "staleDays": 44,
+      "staleDays": 45,
       "license": "MIT",
       "description": "AI / Agent 学习记录与开源项目笔记。Markdown 写作，Jekyll + GitHub Pages 自动发布。",
       "isMirror": false,
@@ -383,7 +383,7 @@
       "issues": 0,
       "sizeKB": 28533,
       "pushedAt": "2026-11-04T08:36:40Z",
-      "staleDays": 52,
+      "staleDays": 53,
       "license": "MIT",
       "description": "Autonomous pentest legion — AI commander + worker swarm + layered fact-intent graph (copy of N1nEmAn/sapper-v2)",
       "isMirror": false,
@@ -456,7 +456,7 @@
     {
       "name": "cve-poc",
       "url": "https://github.com/123caiji/cve-poc",
-      "pushedAt": "2026-12-26T05:13:01Z"
+      "pushedAt": "2026-12-27T05:12:22Z"
     },
     {
       "name": "sahara",
