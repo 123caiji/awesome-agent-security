@@ -4,7 +4,7 @@
   "owner": "deepseek-ai",
   "name": "deepseek-harness",
   "url": "https://github.com/deepseek-ai/deepseek-harness",
-  "stars": 300521,
+  "stars": 300736,
   "lang": "TypeScript",
   "desc": "DeepSeek Harness: Everything is a Plugin.",
   "topics": [
@@ -75,7 +75,7 @@
   "url": "https://github.com/Coff0xc/catchclaw",
   "stars": 35,
   "lang": "Go",
-  "desc": "Authorized AI/LLM platform assessment in Go (MIT). Version, module count, and platform profiles are in the README. Written authorization required for every target.",
+  "desc": "Enterprise AI agent risk workbench in Go. Review exposure, dependencies and authorization, trace business outcomes, and independently verify fixes.",
   "topics": [
    "ai-security",
    "dify",
