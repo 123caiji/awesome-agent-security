@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T09:26:07.284Z",
+  "generatedAt": "2026-12-28T06:22:29.982Z",
   "owner": "123caiji",
   "profile": {
     "followers": 6,
@@ -18,7 +18,7 @@
     "suggestions": 6
   },
   "trend": {
-    "since": "2026-12-27T00:43:31.473Z",
+    "since": "2026-12-27T09:26:07.284Z",
     "changes": [
       {
         "key": "repos",
@@ -51,9 +51,9 @@
       {
         "key": "commits7d",
         "label": "近 7 天提交",
-        "before": 110,
+        "before": 108,
         "after": 108,
-        "delta": -2
+        "delta": 0
       },
       {
         "key": "blocking",
@@ -75,7 +75,7 @@
   "suggestions": [
     {
       "repo": "ai-world",
-      "problem": "体积记录 55 MB，但当前 HEAD 只有 17.9 MB",
+      "problem": "体积记录 54 MB，但当前 HEAD 只有 18.1 MB",
       "advice": "历史已重写，等 GitHub 服务端回收（可主动联系支持加速），无需再处理"
     },
     {
@@ -113,8 +113,8 @@
       "stars": 5,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 56235,
-      "pushedAt": "2026-12-27T07:35:47Z",
+      "sizeKB": 55536,
+      "pushedAt": "2026-12-28T05:41:42Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
@@ -124,7 +124,7 @@
       "archived": false,
       "isProfile": false,
       "defaultBranch": "main",
-      "headKB": 18380
+      "headKB": 18502
     },
     {
       "name": "123caiji",
@@ -133,8 +133,8 @@
       "stars": 0,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 343,
-      "pushedAt": "2026-12-27T06:17:39Z",
+      "sizeKB": 352,
+      "pushedAt": "2026-12-28T04:18:01Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "GitHub profile README with live stats and an auto-generated contribution snake.",
@@ -146,14 +146,33 @@
       "defaultBranch": "main"
     },
     {
+      "name": "hunt-lab",
+      "url": "https://github.com/123caiji/hunt-lab",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "issues": 0,
+      "sizeKB": 65,
+      "pushedAt": "2026-12-28T00:20:08Z",
+      "staleDays": 0,
+      "license": "MIT",
+      "description": "白名单内的狩猎自动化：只打公开授权靶场（scanme/vulnweb），限速 + 非侵入模板，不扫自有资产。",
+      "isMirror": false,
+      "hasWiki": false,
+      "commits7d": 1,
+      "archived": false,
+      "isProfile": false,
+      "defaultBranch": "main"
+    },
+    {
       "name": "awesome-agent-security",
       "url": "https://github.com/123caiji/awesome-agent-security",
       "language": "JavaScript",
       "stars": 1,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 392,
-      "pushedAt": "2026-12-27T00:44:25Z",
+      "sizeKB": 398,
+      "pushedAt": "2026-12-27T10:13:56Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
@@ -173,7 +192,7 @@
       "issues": 2,
       "sizeKB": 2575,
       "pushedAt": "2026-12-27T00:01:42Z",
-      "staleDays": 0,
+      "staleDays": 1,
       "license": "MIT",
       "description": "kangyang-digital-twin graduation project",
       "isMirror": false,
@@ -211,7 +230,7 @@
       "issues": 0,
       "sizeKB": 4650,
       "pushedAt": "2026-12-26T03:37:01Z",
-      "staleDays": 1,
+      "staleDays": 2,
       "license": "MIT",
       "description": "Tama · Windows 桌面猫：键帽气泡 + DSH 状态联动 + 数据驱动皮肤（单文件原生 / 零依赖 / 离线）",
       "isMirror": false,
@@ -230,31 +249,12 @@
       "issues": 1,
       "sizeKB": 1729,
       "pushedAt": "2026-12-22T14:11:30Z",
-      "staleDays": 4,
+      "staleDays": 5,
       "license": "MIT",
       "description": "Memory and token-optimization plugin toolkit for DeepSeek Harness: cross-session knowledge graph memory + five-layer token-saving orchestration.",
       "isMirror": false,
       "hasWiki": false,
       "commits7d": 0,
-      "archived": false,
-      "isProfile": false,
-      "defaultBranch": "main"
-    },
-    {
-      "name": "hunt-lab",
-      "url": "https://github.com/123caiji/hunt-lab",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "issues": 0,
-      "sizeKB": 63,
-      "pushedAt": "2026-12-20T23:55:00Z",
-      "staleDays": 6,
-      "license": "MIT",
-      "description": "白名单内的狩猎自动化：只打公开授权靶场（scanme/vulnweb），限速 + 非侵入模板，不扫自有资产。",
-      "isMirror": false,
-      "hasWiki": false,
-      "commits7d": 1,
       "archived": false,
       "isProfile": false,
       "defaultBranch": "main"
@@ -268,7 +268,7 @@
       "issues": 0,
       "sizeKB": 140750,
       "pushedAt": "2026-11-27T03:32:26Z",
-      "staleDays": 30,
+      "staleDays": 31,
       "license": "MIT",
       "description": "Mirror of morluto/rea",
       "isMirror": true,
@@ -288,7 +288,7 @@
       "issues": 0,
       "sizeKB": 1958,
       "pushedAt": "2026-11-12T06:20:06Z",
-      "staleDays": 45,
+      "staleDays": 46,
       "license": "MIT",
       "description": "Security Research Toolkit and HackSkills Knowledge Base - Authorized Penetration Testing, Bug Bounty, Web/API Security",
       "isMirror": false,
@@ -307,7 +307,7 @@
       "issues": 0,
       "sizeKB": 218,
       "pushedAt": "2026-11-12T05:33:32Z",
-      "staleDays": 45,
+      "staleDays": 46,
       "license": "MIT",
       "description": "中文大模型学习笔记:MLY 与大模型基础系列的图文深度总结、要点提炼与多轮验证版整理。个人学习总结,欢迎斧正。",
       "isMirror": false,
@@ -326,7 +326,7 @@
       "issues": 0,
       "sizeKB": 9,
       "pushedAt": "2026-11-12T05:07:53Z",
-      "staleDays": 45,
+      "staleDays": 46,
       "license": "MIT",
       "description": "AI / Agent 学习记录与开源项目笔记。Markdown 写作，Jekyll + GitHub Pages 自动发布。",
       "isMirror": false,
@@ -345,7 +345,7 @@
       "issues": 0,
       "sizeKB": 6004,
       "pushedAt": "2026-11-05T10:26:42Z",
-      "staleDays": 51,
+      "staleDays": 52,
       "license": "NOASSERTION",
       "description": "镜像：Agensh 论文项目页（arXiv:2609.26781，Microsoft Research），非原作者仓库",
       "isMirror": true,
@@ -364,7 +364,7 @@
       "issues": 0,
       "sizeKB": 9316,
       "pushedAt": "2026-11-05T09:36:09Z",
-      "staleDays": 51,
+      "staleDays": 52,
       "license": "Apache-2.0",
       "description": "Mirror of storytold/craft-anything",
       "isMirror": true,
@@ -402,7 +402,7 @@
       "issues": 0,
       "sizeKB": 267750,
       "pushedAt": "2026-10-29T12:36:30Z",
-      "staleDays": 58,
+      "staleDays": 59,
       "license": "MIT",
       "description": "基于 STM32 的物联网智能家居与环境监测项目集合:智能家居控制系统(STM32F103)、LoRa 环境监测网络、FreeRTOS 工程、电路图与元器件清单,附 IoT 平台从 0 到 1 构建指南笔记。",
       "isMirror": false,
@@ -422,7 +422,7 @@
       "issues": 0,
       "sizeKB": 5784,
       "pushedAt": "2026-10-29T12:11:31Z",
-      "staleDays": 58,
+      "staleDays": 59,
       "license": "NOASSERTION",
       "description": "中文 AI/LLM Agent 系统学习知识库:15 章从交互入口、MCP 协议、Agent 主体到构建自己的 Agent 全流程,附真实可运行的 LangGraph 实战项目。个人学习总结,欢迎斧正。",
       "isMirror": false,
@@ -441,7 +441,7 @@
       "issues": 0,
       "sizeKB": 20,
       "pushedAt": "2026-10-29T12:10:05Z",
-      "staleDays": 58,
+      "staleDays": 59,
       "license": "MIT",
       "description": "Live cockpit for DeepSeek Harness: what this session is doing right now, what needs you, what it costs (host projection + right-sidebar panel).",
       "isMirror": false,
@@ -456,7 +456,7 @@
     {
       "name": "cve-poc",
       "url": "https://github.com/123caiji/cve-poc",
-      "pushedAt": "2026-12-27T05:12:22Z"
+      "pushedAt": "2026-12-28T05:10:53Z"
     },
     {
       "name": "sahara",
