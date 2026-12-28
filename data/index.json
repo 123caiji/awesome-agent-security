@@ -4,7 +4,7 @@
   "owner": "deepseek-ai",
   "name": "deepseek-harness",
   "url": "https://github.com/deepseek-ai/deepseek-harness",
-  "stars": 300930,
+  "stars": 301355,
   "lang": "TypeScript",
   "desc": "DeepSeek Harness: Everything is a Plugin.",
   "topics": [
@@ -125,7 +125,7 @@
   "url": "https://github.com/Coff0xc/LLM-Security-Assessment-Framework",
   "stars": 28,
   "lang": "Python",
-  "desc": "FORGEDAN — An Evolutionary Framework for LLM Security Assessment | 6 Attack Methods | 18 Model Adapters | Vue 3 Dashboard | Web Security Scanning",
+  "desc": "Self-hosted AI safety workbench for sensitive data protection, consent-based memory, task review, safe recovery, and verifiable security evidence.",
   "topics": [
    "adversarial-attacks",
    "ai-safety",
