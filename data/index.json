@@ -4,7 +4,7 @@
   "owner": "deepseek-ai",
   "name": "deepseek-harness",
   "url": "https://github.com/deepseek-ai/deepseek-harness",
-  "stars": 301355,
+  "stars": 301505,
   "lang": "TypeScript",
   "desc": "DeepSeek Harness: Everything is a Plugin.",
   "topics": [
@@ -127,16 +127,21 @@
   "lang": "Python",
   "desc": "Self-hosted AI safety workbench for sensitive data protection, consent-based memory, task review, safe recovery, and verifiable security evidence.",
   "topics": [
-   "adversarial-attacks",
+   "ai-governance",
    "ai-safety",
+   "ai-security",
+   "audit",
    "cybersecurity",
-   "evolutionary-algorithm",
-   "flask",
-   "jailbreak",
+   "data-privacy",
+   "data-protection",
+   "data-redaction",
+   "github-actions",
    "llm-security",
-   "prompt-injection",
-   "red-team",
-   "vue3"
+   "policy-enforcement",
+   "prompt-injection-detection",
+   "responsible-ai",
+   "security-assessment",
+   "self-hosted"
   ],
   "note": "FORGEDAN：6 类攻击方法 + 18 项指标的 LLM 安全评测框架。"
  },
