@@ -4,7 +4,7 @@
   "owner": "deepseek-ai",
   "name": "deepseek-harness",
   "url": "https://github.com/deepseek-ai/deepseek-harness",
-  "stars": 301505,
+  "stars": 301750,
   "lang": "TypeScript",
   "desc": "DeepSeek Harness: Everything is a Plugin.",
   "topics": [
@@ -75,7 +75,7 @@
   "url": "https://github.com/Coff0xc/catchclaw",
   "stars": 35,
   "lang": "Go",
-  "desc": "Enterprise AI agent risk workbench in Go. Review exposure, dependencies and authorization, trace business outcomes, and independently verify fixes.",
+  "desc": "Evidence-driven AI agent security workbench and durable runtime in Go. Asset inventory, exposure, supply chain, authorization, case triage and independent repair verification.",
   "topics": [
    "agent-security",
    "agentic-ai",
