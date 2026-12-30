@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:18:01.886Z",
+  "generatedAt": "2026-12-30T09:52:44.526Z",
   "owner": "123caiji",
   "profile": {
     "followers": 6,
@@ -18,7 +18,7 @@
     "suggestions": 6
   },
   "trend": {
-    "since": "2026-12-29T10:00:11.972Z",
+    "since": "2026-12-30T06:18:01.886Z",
     "changes": [
       {
         "key": "repos",
@@ -51,9 +51,9 @@
       {
         "key": "commits7d",
         "label": "近 7 天提交",
-        "before": 109,
+        "before": 108,
         "after": 108,
-        "delta": -1
+        "delta": 0
       },
       {
         "key": "blocking",
@@ -113,18 +113,37 @@
       "stars": 5,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 57054,
-      "pushedAt": "2026-12-30T04:38:34Z",
+      "sizeKB": 57120,
+      "pushedAt": "2026-12-30T07:24:18Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
       "isMirror": false,
       "hasWiki": false,
-      "commits7d": 61,
+      "commits7d": 60,
       "archived": false,
       "isProfile": false,
       "defaultBranch": "main",
-      "headKB": 18936
+      "headKB": 18964
+    },
+    {
+      "name": "awesome-agent-security",
+      "url": "https://github.com/123caiji/awesome-agent-security",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "issues": 0,
+      "sizeKB": 431,
+      "pushedAt": "2026-12-30T06:18:55Z",
+      "staleDays": 0,
+      "license": "MIT",
+      "description": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
+      "isMirror": false,
+      "hasWiki": false,
+      "commits7d": 27,
+      "archived": false,
+      "isProfile": false,
+      "defaultBranch": "main"
     },
     {
       "name": "123caiji",
@@ -143,25 +162,6 @@
       "commits7d": 14,
       "archived": false,
       "isProfile": true,
-      "defaultBranch": "main"
-    },
-    {
-      "name": "awesome-agent-security",
-      "url": "https://github.com/123caiji/awesome-agent-security",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "issues": 0,
-      "sizeKB": 424,
-      "pushedAt": "2026-12-29T10:54:45Z",
-      "staleDays": 0,
-      "license": "MIT",
-      "description": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
-      "isMirror": false,
-      "hasWiki": false,
-      "commits7d": 26,
-      "archived": false,
-      "isProfile": false,
       "defaultBranch": "main"
     },
     {
@@ -211,7 +211,7 @@
       "issues": 0,
       "sizeKB": 27485,
       "pushedAt": "2026-12-26T09:05:20Z",
-      "staleDays": 3,
+      "staleDays": 4,
       "license": "MIT",
       "description": "Typorea — a next-generation Markdown editor (MarkText fork)",
       "isMirror": false,
@@ -288,7 +288,7 @@
       "issues": 0,
       "sizeKB": 1958,
       "pushedAt": "2026-11-12T06:20:06Z",
-      "staleDays": 47,
+      "staleDays": 48,
       "license": "MIT",
       "description": "Security Research Toolkit and HackSkills Knowledge Base - Authorized Penetration Testing, Bug Bounty, Web/API Security",
       "isMirror": false,
@@ -364,7 +364,7 @@
       "issues": 0,
       "sizeKB": 9316,
       "pushedAt": "2026-11-05T09:36:09Z",
-      "staleDays": 54,
+      "staleDays": 55,
       "license": "Apache-2.0",
       "description": "Mirror of storytold/craft-anything",
       "isMirror": true,
@@ -383,7 +383,7 @@
       "issues": 0,
       "sizeKB": 28533,
       "pushedAt": "2026-11-04T08:36:40Z",
-      "staleDays": 55,
+      "staleDays": 56,
       "license": "MIT",
       "description": "Autonomous pentest legion — AI commander + worker swarm + layered fact-intent graph (copy of N1nEmAn/sapper-v2)",
       "isMirror": false,

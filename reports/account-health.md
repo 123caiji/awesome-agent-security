@@ -1,6 +1,6 @@
 # 账号健康报告 · 123caiji
 
-> 自动生成于 2026-12-30T06:18:01.886Z（UTC）· 由 .github/workflows/account-scan.yml 每日扫描，请勿手改
+> 自动生成于 2026-12-30T09:52:44.526Z（UTC）· 由 .github/workflows/account-scan.yml 每日扫描，请勿手改
 
 ## 概览
 
@@ -14,18 +14,6 @@
 | 开着但未使用的 Wiki | 1 个仓库（GitHub 默认开启，建议关掉） |
 | 待处理（阻塞） | 0 |
 | 待处理（建议） | 6 |
-
-## 较上一次扫描（2026-12-29）
-
-| 指标 | 上次 | 现在 | 变化 |
-| --- | --- | --- | --- |
-| 公开仓库 | 69 | 69 | 持平 |
-| 自有仓库 star | 27 | 27 | 持平 |
-| 未关闭 issue/PR | 4 | 4 | 持平 |
-| 近 7 天活跃仓库 | 6 | 6 | 持平 |
-| 近 7 天提交 | 109 | 108 | -1 |
-| 阻塞项 | 0 | 0 | 持平 |
-| 建议项 | 6 | 6 | 持平 |
 
 ## 待处理
 
@@ -44,9 +32,9 @@
 
 | 仓库 | 语言 | ★ | Fork | Issue/PR | 记录体积 | HEAD 体积 | 近 7 天提交 | 最后推送 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ai-world](https://github.com/123caiji/ai-world) | JavaScript | 5 | 0 | 0 | 56 MB | 18.5 MB | 61 | 2026-12-30 | MIT |
+| [ai-world](https://github.com/123caiji/ai-world) | JavaScript | 5 | 0 | 0 | 56 MB | 18.5 MB | 60 | 2026-12-30 | MIT |
+| [awesome-agent-security](https://github.com/123caiji/awesome-agent-security) | JavaScript | 1 | 0 | 0 | 431 KB | — | 27 | 2026-12-30 | MIT |
 | [123caiji](https://github.com/123caiji/123caiji) | JavaScript | 0 | 0 | 0 | 366 KB | — | 14 | 2026-12-30 | MIT |
-| [awesome-agent-security](https://github.com/123caiji/awesome-agent-security) | JavaScript | 1 | 0 | 0 | 424 KB | — | 26 | 2026-12-29 | MIT |
 | [kangyang-digital-twin](https://github.com/123caiji/kangyang-digital-twin) | Vue | 1 | 0 | 3 | 3 MB | — | 0 | 2026-12-29 | MIT |
 | [hunt-lab](https://github.com/123caiji/hunt-lab) | JavaScript | 0 | 0 | 0 | 65 KB | — | 1 | 2026-12-28 | MIT |
 | [typorea](https://github.com/123caiji/typorea) | TypeScript | 0 | 0 | 0 | 27 MB | — | 4 | 2026-12-26 | MIT |
@@ -99,7 +87,7 @@
 | [toolkit](https://github.com/123caiji/toolkit) | 2026-09-02 | 118 天未动 |
 | [architecture-open-source-research](https://github.com/123caiji/architecture-open-source-research) | 2026-08-12 | 139 天未动 |
 | [binwalk](https://github.com/123caiji/binwalk) | 2026-08-11 | 140 天未动 |
-| [vero](https://github.com/123caiji/vero) | 2026-08-07 | 144 天未动 |
+| [vero](https://github.com/123caiji/vero) | 2026-08-07 | 145 天未动 |
 | [hexstrike-ai](https://github.com/123caiji/hexstrike-ai) | 2026-08-03 | 148 天未动 |
 | [term3-lab](https://github.com/123caiji/term3-lab) | 2026-07-14 | 168 天未动 |
 | [Bad-Guy](https://github.com/123caiji/Bad-Guy) | 2026-07-02 | 180 天未动 |
@@ -107,16 +95,16 @@
 | [Code-Audit](https://github.com/123caiji/Code-Audit) | 2026-06-30 | 182 天未动 |
 | [database_scan](https://github.com/123caiji/database_scan) | 2026-06-17 | 196 天未动 |
 | [audit-skills](https://github.com/123caiji/audit-skills) | 2026-06-16 | 197 天未动 |
-| [CACM](https://github.com/123caiji/CACM) | 2026-06-10 | 202 天未动 |
-| [net-audit-skills](https://github.com/123caiji/net-audit-skills) | 2026-06-01 | 211 天未动 |
+| [CACM](https://github.com/123caiji/CACM) | 2026-06-10 | 203 天未动 |
+| [net-audit-skills](https://github.com/123caiji/net-audit-skills) | 2026-06-01 | 212 天未动 |
 | [Hexstrike-ai-6.2](https://github.com/123caiji/Hexstrike-ai-6.2) | 2026-04-21 | 252 天未动 |
 | [java-decompile-mcp](https://github.com/123caiji/java-decompile-mcp) | 2026-01-23 | 340 天未动 |
 | [memory-shell-mcp](https://github.com/123caiji/memory-shell-mcp) | 2026-01-14 | 350 天未动 |
-| [Code-Audit-Scanner](https://github.com/123caiji/Code-Audit-Scanner) | 2025-12-25 | 369 天未动 |
+| [Code-Audit-Scanner](https://github.com/123caiji/Code-Audit-Scanner) | 2025-12-25 | 370 天未动 |
 | [DarKnuclei](https://github.com/123caiji/DarKnuclei) | 2025-06-06 | 571 天未动 |
 | [teorias-numeradas](https://github.com/123caiji/teorias-numeradas) | 2025-06-02 | 576 天未动 |
 | [xxl-job-FLM](https://github.com/123caiji/xxl-job-FLM) | 2025-01-26 | 702 天未动 |
-| [mqtt-pwn](https://github.com/123caiji/mqtt-pwn) | 2024-08-09 | 872 天未动 |
+| [mqtt-pwn](https://github.com/123caiji/mqtt-pwn) | 2024-08-09 | 873 天未动 |
 | [manuals](https://github.com/123caiji/manuals) | 2022-04-28 | 1706 天未动 |
 
 _统计口径：GitHub 公开 API 的 /users/123caiji/repos。阻塞阈值：无许可证、体积 > 50 MB、超过 90 天无推送；体积会再用当前 HEAD 的树大小交叉校验，历史已重写但 GitHub 记录滞后的仓库只算建议项。声明为镜像（description 以 Mirror of / 镜像 开头）的仓库，体积问题只算建议项。_
