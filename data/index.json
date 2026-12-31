@@ -4,7 +4,7 @@
   "owner": "deepseek-ai",
   "name": "deepseek-harness",
   "url": "https://github.com/deepseek-ai/deepseek-harness",
-  "stars": 303034,
+  "stars": 303215,
   "lang": "TypeScript",
   "desc": "DeepSeek Harness: Everything is a Plugin.",
   "topics": [
@@ -237,7 +237,7 @@
   "owner": "Coff0xc",
   "name": "agentharbor",
   "url": "https://github.com/Coff0xc/agentharbor",
-  "stars": 8,
+  "stars": 9,
   "lang": "Go",
   "desc": "Sahara is an open-source honeypot platform for security investigations, developer testing and education. Simulated services, event timelines, case management and verifiable evidence.",
   "topics": [
