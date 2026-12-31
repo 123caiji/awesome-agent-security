@@ -4,7 +4,7 @@
   "owner": "deepseek-ai",
   "name": "deepseek-harness",
   "url": "https://github.com/deepseek-ai/deepseek-harness",
-  "stars": 302706,
+  "stars": 303034,
   "lang": "TypeScript",
   "desc": "DeepSeek Harness: Everything is a Plugin.",
   "topics": [
@@ -235,20 +235,9 @@
  {
   "section": "AI 安全与红队工具",
   "owner": "Coff0xc",
-  "name": "vero",
-  "url": "https://github.com/Coff0xc/vero",
-  "stars": 7,
-  "lang": "Go",
-  "desc": "Evidence-Driven Autonomous Red Team Agent - The first AI penetration testing tool you can actually trust",
-  "topics": [],
-  "note": "Go 写的证据驱动自主红队 Agent，面向授权渗透测试。"
- },
- {
-  "section": "AI 安全与红队工具",
-  "owner": "Coff0xc",
   "name": "agentharbor",
   "url": "https://github.com/Coff0xc/agentharbor",
-  "stars": 7,
+  "stars": 8,
   "lang": "Go",
   "desc": "Sahara is an open-source honeypot platform for security investigations, developer testing and education. Simulated services, event timelines, case management and verifiable evidence.",
   "topics": [
@@ -271,6 +260,17 @@
    "threat-intelligence"
   ],
   "note": "Go 蜜罐：伪装成内部小业务（HTTP/SSH/假 OpenAI API/可选 MCP），拿加密证据 + 种植凭据串联，中心 + 最多 20 节点。明确不是 AI 鉴定器。"
+ },
+ {
+  "section": "AI 安全与红队工具",
+  "owner": "Coff0xc",
+  "name": "vero",
+  "url": "https://github.com/Coff0xc/vero",
+  "stars": 7,
+  "lang": "Go",
+  "desc": "Evidence-Driven Autonomous Red Team Agent - The first AI penetration testing tool you can actually trust",
+  "topics": [],
+  "note": "Go 写的证据驱动自主红队 Agent，面向授权渗透测试。"
  },
  {
   "section": "我的项目",
