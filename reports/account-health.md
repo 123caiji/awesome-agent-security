@@ -1,6 +1,6 @@
 # 账号健康报告 · 123caiji
 
-> 自动生成于 2026-12-31T09:51:18.610Z（UTC）· 由 .github/workflows/account-scan.yml 每日扫描，请勿手改
+> 自动生成于 2027-01-01T00:31:31.003Z（UTC）· 由 .github/workflows/account-scan.yml 每日扫描，请勿手改
 
 ## 概览
 
@@ -15,25 +15,13 @@
 | 待处理（阻塞） | 0 |
 | 待处理（建议） | 6 |
 
-## 较上一次扫描（2026-12-31）
-
-| 指标 | 上次 | 现在 | 变化 |
-| --- | --- | --- | --- |
-| 公开仓库 | 69 | 69 | 持平 |
-| 自有仓库 star | 27 | 27 | 持平 |
-| 未关闭 issue/PR | 5 | 5 | 持平 |
-| 近 7 天活跃仓库 | 6 | 6 | 持平 |
-| 近 7 天提交 | 107 | 109 | +2 |
-| 阻塞项 | 0 | 0 | 持平 |
-| 建议项 | 6 | 6 | 持平 |
-
 ## 待处理
 
 ### 建议
 
 | 仓库 | 问题 | 建议 |
 | --- | --- | --- |
-| ai-world | 体积记录 59 MB，但当前 HEAD 只有 18.7 MB | 历史已重写，等 GitHub 服务端回收（可主动联系支持加速），无需再处理 |
+| ai-world | 体积记录 59 MB，但当前 HEAD 只有 18.8 MB | 历史已重写，等 GitHub 服务端回收（可主动联系支持加速），无需再处理 |
 | rea | 仓库体积 137 MB（镜像仓，体积来自上游，HEAD 85.7 MB） | 镜像仓不追上游历史体积；要减体积只能裁剪镜像内容或停掉镜像，否则无需处理 |
 | agens-harness | 许可证未被 GitHub 识别 | 用了自定义或 CC 类许可时可忽略；想统一成 MIT / Apache-2.0 就换掉 LICENSE |
 | stm32-iot-smart-home | 体积记录 261 MB，但当前 HEAD 只有 0.5 MB | 历史已重写，等 GitHub 服务端回收（可主动联系支持加速），无需再处理 |
@@ -44,9 +32,9 @@
 
 | 仓库 | 语言 | ★ | Fork | Issue/PR | 记录体积 | HEAD 体积 | 近 7 天提交 | 最后推送 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ai-world](https://github.com/123caiji/ai-world) | JavaScript | 5 | 0 | 0 | 59 MB | 18.7 MB | 61 | 2026-12-31 | MIT |
-| [123caiji](https://github.com/123caiji/123caiji) | JavaScript | 0 | 0 | 0 | 373 KB | — | 14 | 2026-12-31 | MIT |
-| [awesome-agent-security](https://github.com/123caiji/awesome-agent-security) | JavaScript | 1 | 0 | 0 | 443 KB | — | 27 | 2026-12-31 | MIT |
+| [ai-world](https://github.com/123caiji/ai-world) | JavaScript | 5 | 0 | 0 | 59 MB | 18.8 MB | 60 | 2026-12-31 | MIT |
+| [123caiji](https://github.com/123caiji/123caiji) | JavaScript | 0 | 0 | 0 | 377 KB | — | 14 | 2026-12-31 | MIT |
+| [awesome-agent-security](https://github.com/123caiji/awesome-agent-security) | JavaScript | 1 | 0 | 0 | 449 KB | — | 28 | 2026-12-31 | MIT |
 | [kangyang-digital-twin](https://github.com/123caiji/kangyang-digital-twin) | Vue | 1 | 0 | 4 | 3 MB | — | 0 | 2026-12-30 | MIT |
 | [hunt-lab](https://github.com/123caiji/hunt-lab) | JavaScript | 0 | 0 | 0 | 65 KB | — | 1 | 2026-12-28 | MIT |
 | [typorea](https://github.com/123caiji/typorea) | TypeScript | 0 | 0 | 0 | 27 MB | — | 4 | 2026-12-26 | MIT |
@@ -93,30 +81,30 @@
 | [anatomy](https://github.com/123caiji/anatomy) | 2026-10-18 | 有更新 |
 | [AegisHook](https://github.com/123caiji/AegisHook) | 2026-10-12 | 有更新 |
 | [ScopeSentry](https://github.com/123caiji/ScopeSentry) | 2026-10-11 | 有更新 |
-| [kb-graph](https://github.com/123caiji/kb-graph) | 2026-09-10 | 111 天未动 |
+| [kb-graph](https://github.com/123caiji/kb-graph) | 2026-09-10 | 112 天未动 |
 | [AgentRed](https://github.com/123caiji/AgentRed) | 2026-09-08 | 114 天未动 |
-| [Cairn](https://github.com/123caiji/Cairn) | 2026-09-07 | 114 天未动 |
-| [toolkit](https://github.com/123caiji/toolkit) | 2026-09-02 | 119 天未动 |
-| [architecture-open-source-research](https://github.com/123caiji/architecture-open-source-research) | 2026-08-12 | 140 天未动 |
-| [binwalk](https://github.com/123caiji/binwalk) | 2026-08-11 | 141 天未动 |
+| [Cairn](https://github.com/123caiji/Cairn) | 2026-09-07 | 115 天未动 |
+| [toolkit](https://github.com/123caiji/toolkit) | 2026-09-02 | 120 天未动 |
+| [architecture-open-source-research](https://github.com/123caiji/architecture-open-source-research) | 2026-08-12 | 141 天未动 |
+| [binwalk](https://github.com/123caiji/binwalk) | 2026-08-11 | 142 天未动 |
 | [vero](https://github.com/123caiji/vero) | 2026-08-07 | 146 天未动 |
-| [hexstrike-ai](https://github.com/123caiji/hexstrike-ai) | 2026-08-03 | 149 天未动 |
-| [term3-lab](https://github.com/123caiji/term3-lab) | 2026-07-14 | 169 天未动 |
-| [Bad-Guy](https://github.com/123caiji/Bad-Guy) | 2026-07-02 | 181 天未动 |
+| [hexstrike-ai](https://github.com/123caiji/hexstrike-ai) | 2026-08-03 | 150 天未动 |
+| [term3-lab](https://github.com/123caiji/term3-lab) | 2026-07-14 | 170 天未动 |
+| [Bad-Guy](https://github.com/123caiji/Bad-Guy) | 2026-07-02 | 182 天未动 |
 | [astah-diagram-automation](https://github.com/123caiji/astah-diagram-automation) | 2026-07-01 | 183 天未动 |
-| [Code-Audit](https://github.com/123caiji/Code-Audit) | 2026-06-30 | 183 天未动 |
+| [Code-Audit](https://github.com/123caiji/Code-Audit) | 2026-06-30 | 184 天未动 |
 | [database_scan](https://github.com/123caiji/database_scan) | 2026-06-17 | 197 天未动 |
 | [audit-skills](https://github.com/123caiji/audit-skills) | 2026-06-16 | 198 天未动 |
-| [CACM](https://github.com/123caiji/CACM) | 2026-06-10 | 203 天未动 |
+| [CACM](https://github.com/123caiji/CACM) | 2026-06-10 | 204 天未动 |
 | [net-audit-skills](https://github.com/123caiji/net-audit-skills) | 2026-06-01 | 213 天未动 |
-| [Hexstrike-ai-6.2](https://github.com/123caiji/Hexstrike-ai-6.2) | 2026-04-21 | 253 天未动 |
-| [java-decompile-mcp](https://github.com/123caiji/java-decompile-mcp) | 2026-01-23 | 341 天未动 |
+| [Hexstrike-ai-6.2](https://github.com/123caiji/Hexstrike-ai-6.2) | 2026-04-21 | 254 天未动 |
+| [java-decompile-mcp](https://github.com/123caiji/java-decompile-mcp) | 2026-01-23 | 342 天未动 |
 | [memory-shell-mcp](https://github.com/123caiji/memory-shell-mcp) | 2026-01-14 | 351 天未动 |
 | [Code-Audit-Scanner](https://github.com/123caiji/Code-Audit-Scanner) | 2025-12-25 | 371 天未动 |
-| [DarKnuclei](https://github.com/123caiji/DarKnuclei) | 2025-06-06 | 572 天未动 |
+| [DarKnuclei](https://github.com/123caiji/DarKnuclei) | 2025-06-06 | 573 天未动 |
 | [teorias-numeradas](https://github.com/123caiji/teorias-numeradas) | 2025-06-02 | 577 天未动 |
-| [xxl-job-FLM](https://github.com/123caiji/xxl-job-FLM) | 2025-01-26 | 703 天未动 |
+| [xxl-job-FLM](https://github.com/123caiji/xxl-job-FLM) | 2025-01-26 | 704 天未动 |
 | [mqtt-pwn](https://github.com/123caiji/mqtt-pwn) | 2024-08-09 | 874 天未动 |
-| [manuals](https://github.com/123caiji/manuals) | 2022-04-28 | 1707 天未动 |
+| [manuals](https://github.com/123caiji/manuals) | 2022-04-28 | 1708 天未动 |
 
 _统计口径：GitHub 公开 API 的 /users/123caiji/repos。阻塞阈值：无许可证、体积 > 50 MB、超过 90 天无推送；体积会再用当前 HEAD 的树大小交叉校验，历史已重写但 GitHub 记录滞后的仓库只算建议项。声明为镜像（description 以 Mirror of / 镜像 开头）的仓库，体积问题只算建议项。_
