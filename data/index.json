@@ -4,7 +4,7 @@
   "owner": "deepseek-ai",
   "name": "deepseek-harness",
   "url": "https://github.com/deepseek-ai/deepseek-harness",
-  "stars": 303396,
+  "stars": 303555,
   "lang": "TypeScript",
   "desc": "DeepSeek Harness: Everything is a Plugin.",
   "topics": [
@@ -246,6 +246,8 @@
    "canary",
    "deception",
    "decoy",
+   "digital-forensics",
+   "distributed-systems",
    "docker",
    "golang",
    "honeypot",
@@ -255,6 +257,7 @@
    "mcp",
    "openai",
    "security",
+   "security-research",
    "ssh",
    "threat-hunting",
    "threat-intelligence"
