@@ -4,7 +4,7 @@
   "owner": "deepseek-ai",
   "name": "deepseek-harness",
   "url": "https://github.com/deepseek-ai/deepseek-harness",
-  "stars": 303215,
+  "stars": 303396,
   "lang": "TypeScript",
   "desc": "DeepSeek Harness: Everything is a Plugin.",
   "topics": [
@@ -20,7 +20,7 @@
   "owner": "Coff0xc",
   "name": "AutoRedTeam-Orchestrator",
   "url": "https://github.com/Coff0xc/AutoRedTeam-Orchestrator",
-  "stars": 279,
+  "stars": 280,
   "lang": "Python",
   "desc": "Local MCP/AI attack-surface audit and authorized-engagement evidence gate",
   "topics": [
@@ -41,7 +41,7 @@
   "owner": "Coff0xc",
   "name": "Github-API-scan",
   "url": "https://github.com/Coff0xc/Github-API-scan",
-  "stars": 95,
+  "stars": 96,
   "lang": "Python",
   "desc": "Scan GitHub / local git for leaked AI API keys (OpenAI, Claude, Gemini, xAI, DeepSeek + 50). Pairs each key with its relay URL, checks if it still works, dashboard included.",
   "topics": [
@@ -239,7 +239,7 @@
   "url": "https://github.com/Coff0xc/agentharbor",
   "stars": 9,
   "lang": "Go",
-  "desc": "Sahara is an open-source honeypot platform for security investigations, developer testing and education. Simulated services, event timelines, case management and verifiable evidence.",
+  "desc": "Self-hosted honeypot platform for defensive research. Simulate business workflows across HTTP, SSH and MCP, coordinate multiple nodes, and investigate sessions with AI-assisted review and verifiable evidence.",
   "topics": [
    "ai-agent-security",
    "ai-honeypot",
