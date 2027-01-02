@@ -4,7 +4,7 @@
   "owner": "deepseek-ai",
   "name": "deepseek-harness",
   "url": "https://github.com/deepseek-ai/deepseek-harness",
-  "stars": 303555,
+  "stars": 303807,
   "lang": "TypeScript",
   "desc": "DeepSeek Harness: Everything is a Plugin.",
   "topics": [
@@ -105,7 +105,7 @@
   "owner": "Coff0xc",
   "name": "CTF-MCP",
   "url": "https://github.com/Coff0xc/CTF-MCP",
-  "stars": 32,
+  "stars": 33,
   "lang": "Python",
   "desc": "MCP Server for CTF challenges - 126 tools for Web/Crypto/Pwn",
   "topics": [
