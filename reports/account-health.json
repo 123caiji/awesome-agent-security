@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:12:50.304Z",
+  "generatedAt": "2027-01-02T03:27:35.845Z",
   "owner": "123caiji",
   "profile": {
     "followers": 6,
@@ -12,13 +12,13 @@
     "stars": 27,
     "openIssues": 5,
     "active7d": 6,
-    "commits7d": 109,
+    "commits7d": 107,
     "wikiOn": 1,
     "blocking": 0,
     "suggestions": 6
   },
   "trend": {
-    "since": "2027-01-01T00:31:31.003Z",
+    "since": "2027-01-01T10:12:50.304Z",
     "changes": [
       {
         "key": "repos",
@@ -52,8 +52,8 @@
         "key": "commits7d",
         "label": "近 7 天提交",
         "before": 109,
-        "after": 109,
-        "delta": 0
+        "after": 107,
+        "delta": -2
       },
       {
         "key": "blocking",
@@ -75,7 +75,7 @@
   "suggestions": [
     {
       "repo": "ai-world",
-      "problem": "体积记录 60 MB，但当前 HEAD 只有 18.9 MB",
+      "problem": "体积记录 60 MB，但当前 HEAD 只有 19.0 MB",
       "advice": "历史已重写，等 GitHub 服务端回收（可主动联系支持加速），无需再处理"
     },
     {
@@ -113,8 +113,8 @@
       "stars": 5,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 60990,
-      "pushedAt": "2027-01-01T09:11:13Z",
+      "sizeKB": 61485,
+      "pushedAt": "2027-01-02T01:44:51Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
@@ -124,7 +124,7 @@
       "archived": false,
       "isProfile": false,
       "defaultBranch": "main",
-      "headKB": 19384
+      "headKB": 19486
     },
     {
       "name": "123caiji",
@@ -133,8 +133,8 @@
       "stars": 0,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 381,
-      "pushedAt": "2027-01-01T04:57:40Z",
+      "sizeKB": 388,
+      "pushedAt": "2027-01-02T01:26:40Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "GitHub profile README with live stats and an auto-generated contribution snake.",
@@ -152,14 +152,14 @@
       "stars": 1,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 456,
-      "pushedAt": "2027-01-01T00:32:19Z",
+      "sizeKB": 462,
+      "pushedAt": "2027-01-01T10:59:34Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
       "isMirror": false,
       "hasWiki": false,
-      "commits7d": 27,
+      "commits7d": 26,
       "archived": false,
       "isProfile": false,
       "defaultBranch": "main"
@@ -173,7 +173,7 @@
       "issues": 4,
       "sizeKB": 2639,
       "pushedAt": "2026-12-30T13:17:52Z",
-      "staleDays": 1,
+      "staleDays": 2,
       "license": "MIT",
       "description": "kangyang-digital-twin graduation project",
       "isMirror": false,
@@ -192,7 +192,7 @@
       "issues": 0,
       "sizeKB": 65,
       "pushedAt": "2026-12-28T00:20:08Z",
-      "staleDays": 4,
+      "staleDays": 5,
       "license": "MIT",
       "description": "白名单内的狩猎自动化：只打公开授权靶场（scanme/vulnweb），限速 + 非侵入模板，不扫自有资产。",
       "isMirror": false,
@@ -235,7 +235,7 @@
       "description": "Tama · Windows 桌面猫：键帽气泡 + DSH 状态联动 + 数据驱动皮肤（单文件原生 / 零依赖 / 离线）",
       "isMirror": false,
       "hasWiki": false,
-      "commits7d": 2,
+      "commits7d": 1,
       "archived": false,
       "isProfile": false,
       "defaultBranch": "main"
@@ -249,7 +249,7 @@
       "issues": 1,
       "sizeKB": 1729,
       "pushedAt": "2026-12-22T14:11:30Z",
-      "staleDays": 9,
+      "staleDays": 10,
       "license": "MIT",
       "description": "Memory and token-optimization plugin toolkit for DeepSeek Harness: cross-session knowledge graph memory + five-layer token-saving orchestration.",
       "isMirror": false,
@@ -345,7 +345,7 @@
       "issues": 0,
       "sizeKB": 6004,
       "pushedAt": "2026-11-05T10:26:42Z",
-      "staleDays": 56,
+      "staleDays": 57,
       "license": "NOASSERTION",
       "description": "镜像：Agensh 论文项目页（arXiv:2609.26781，Microsoft Research），非原作者仓库",
       "isMirror": true,
@@ -402,7 +402,7 @@
       "issues": 0,
       "sizeKB": 267750,
       "pushedAt": "2026-10-29T12:36:30Z",
-      "staleDays": 63,
+      "staleDays": 64,
       "license": "MIT",
       "description": "基于 STM32 的物联网智能家居与环境监测项目集合:智能家居控制系统(STM32F103)、LoRa 环境监测网络、FreeRTOS 工程、电路图与元器件清单,附 IoT 平台从 0 到 1 构建指南笔记。",
       "isMirror": false,
@@ -422,7 +422,7 @@
       "issues": 0,
       "sizeKB": 5784,
       "pushedAt": "2026-10-29T12:11:31Z",
-      "staleDays": 63,
+      "staleDays": 64,
       "license": "NOASSERTION",
       "description": "中文 AI/LLM Agent 系统学习知识库:15 章从交互入口、MCP 协议、Agent 主体到构建自己的 Agent 全流程,附真实可运行的 LangGraph 实战项目。个人学习总结,欢迎斧正。",
       "isMirror": false,
@@ -441,7 +441,7 @@
       "issues": 0,
       "sizeKB": 20,
       "pushedAt": "2026-10-29T12:10:05Z",
-      "staleDays": 63,
+      "staleDays": 64,
       "license": "MIT",
       "description": "Live cockpit for DeepSeek Harness: what this session is doing right now, what needs you, what it costs (host projection + right-sidebar panel).",
       "isMirror": false,
