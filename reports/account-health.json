@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T03:27:35.845Z",
+  "generatedAt": "2027-01-02T09:35:28.203Z",
   "owner": "123caiji",
   "profile": {
     "followers": 6,
@@ -11,14 +11,14 @@
     "forks": 51,
     "stars": 27,
     "openIssues": 5,
-    "active7d": 6,
-    "commits7d": 107,
+    "active7d": 4,
+    "commits7d": 102,
     "wikiOn": 1,
     "blocking": 0,
     "suggestions": 6
   },
   "trend": {
-    "since": "2027-01-01T10:12:50.304Z",
+    "since": "2027-01-02T03:27:35.845Z",
     "changes": [
       {
         "key": "repos",
@@ -45,15 +45,15 @@
         "key": "active7d",
         "label": "近 7 天活跃仓库",
         "before": 6,
-        "after": 6,
-        "delta": 0
+        "after": 4,
+        "delta": -2
       },
       {
         "key": "commits7d",
         "label": "近 7 天提交",
-        "before": 109,
-        "after": 107,
-        "delta": -2
+        "before": 107,
+        "after": 102,
+        "delta": -5
       },
       {
         "key": "blocking",
@@ -113,18 +113,18 @@
       "stars": 5,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 61485,
-      "pushedAt": "2027-01-02T01:44:51Z",
+      "sizeKB": 61730,
+      "pushedAt": "2027-01-02T07:15:58Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "AI 大世界 · 实时 AI 情报站：新闻/论文/新模型/GitHub 涨星/DSH 插件，61 个数据源每 165 分钟自动扫描（自愈链，无需人管），每条都带可核验来源",
       "isMirror": false,
       "hasWiki": false,
-      "commits7d": 61,
+      "commits7d": 60,
       "archived": false,
       "isProfile": false,
       "defaultBranch": "main",
-      "headKB": 19486
+      "headKB": 19494
     },
     {
       "name": "123caiji",
@@ -134,7 +134,7 @@
       "forks": 0,
       "issues": 0,
       "sizeKB": 388,
-      "pushedAt": "2027-01-02T01:26:40Z",
+      "pushedAt": "2027-01-02T04:30:00Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "GitHub profile README with live stats and an auto-generated contribution snake.",
@@ -152,14 +152,14 @@
       "stars": 1,
       "forks": 0,
       "issues": 0,
-      "sizeKB": 462,
-      "pushedAt": "2027-01-01T10:59:34Z",
+      "sizeKB": 469,
+      "pushedAt": "2027-01-02T03:28:08Z",
       "staleDays": 0,
       "license": "MIT",
       "description": "AI Agent security tooling + DeepSeek Harness plugin ecosystem, curated and auto-refreshed daily by GitHub Actions.",
       "isMirror": false,
       "hasWiki": false,
-      "commits7d": 26,
+      "commits7d": 27,
       "archived": false,
       "isProfile": false,
       "defaultBranch": "main"
@@ -211,12 +211,12 @@
       "issues": 0,
       "sizeKB": 27485,
       "pushedAt": "2026-12-26T09:05:20Z",
-      "staleDays": 6,
+      "staleDays": 7,
       "license": "MIT",
       "description": "Typorea — a next-generation Markdown editor (MarkText fork)",
       "isMirror": false,
       "hasWiki": true,
-      "commits7d": 4,
+      "commits7d": 0,
       "archived": false,
       "isProfile": false,
       "defaultBranch": "main"
@@ -230,12 +230,12 @@
       "issues": 0,
       "sizeKB": 4650,
       "pushedAt": "2026-12-26T03:37:01Z",
-      "staleDays": 6,
+      "staleDays": 7,
       "license": "MIT",
       "description": "Tama · Windows 桌面猫：键帽气泡 + DSH 状态联动 + 数据驱动皮肤（单文件原生 / 零依赖 / 离线）",
       "isMirror": false,
       "hasWiki": false,
-      "commits7d": 1,
+      "commits7d": 0,
       "archived": false,
       "isProfile": false,
       "defaultBranch": "main"
@@ -268,7 +268,7 @@
       "issues": 0,
       "sizeKB": 140750,
       "pushedAt": "2026-11-27T03:32:26Z",
-      "staleDays": 35,
+      "staleDays": 36,
       "license": "MIT",
       "description": "Mirror of morluto/rea",
       "isMirror": true,
@@ -288,7 +288,7 @@
       "issues": 0,
       "sizeKB": 1958,
       "pushedAt": "2026-11-12T06:20:06Z",
-      "staleDays": 50,
+      "staleDays": 51,
       "license": "MIT",
       "description": "Security Research Toolkit and HackSkills Knowledge Base - Authorized Penetration Testing, Bug Bounty, Web/API Security",
       "isMirror": false,
@@ -307,7 +307,7 @@
       "issues": 0,
       "sizeKB": 218,
       "pushedAt": "2026-11-12T05:33:32Z",
-      "staleDays": 50,
+      "staleDays": 51,
       "license": "MIT",
       "description": "中文大模型学习笔记:MLY 与大模型基础系列的图文深度总结、要点提炼与多轮验证版整理。个人学习总结,欢迎斧正。",
       "isMirror": false,
@@ -326,7 +326,7 @@
       "issues": 0,
       "sizeKB": 9,
       "pushedAt": "2026-11-12T05:07:53Z",
-      "staleDays": 50,
+      "staleDays": 51,
       "license": "MIT",
       "description": "AI / Agent 学习记录与开源项目笔记。Markdown 写作，Jekyll + GitHub Pages 自动发布。",
       "isMirror": false,
@@ -383,7 +383,7 @@
       "issues": 0,
       "sizeKB": 28533,
       "pushedAt": "2026-11-04T08:36:40Z",
-      "staleDays": 58,
+      "staleDays": 59,
       "license": "MIT",
       "description": "Autonomous pentest legion — AI commander + worker swarm + layered fact-intent graph (copy of N1nEmAn/sapper-v2)",
       "isMirror": false,
@@ -456,7 +456,7 @@
     {
       "name": "cve-poc",
       "url": "https://github.com/123caiji/cve-poc",
-      "pushedAt": "2027-01-01T05:10:42Z"
+      "pushedAt": "2027-01-02T05:10:52Z"
     },
     {
       "name": "sahara",
